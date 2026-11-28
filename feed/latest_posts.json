@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261128T230216Z",
+      "facebook_id": "122129789937440979",
+      "published_at": "2026-11-28T23:02:16.016675+00:00",
+      "published_display": "November 28, 2026 · 6:02 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — November 28, 2026\n\n🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: B9.7 (Peaked November 28, 2026 at 06:41 UTC)\n💨 Solar wind speed: 528 km/s (Elevated)\n🌎 Geomagnetic activity: Active (Kp 4.67)\n🚨 NOAA Alert: Geomagnetic K-index of 5\n\nThere's a little more speed in the solar wind! 🌬🌎\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: B9.7 (Peaked November 28, 2026 at 06:41 UTC)\n💨 Solar wind speed: 528 km/s (Elevated)\n🌎 Geomagnetic activity: Active (Kp 4.67)\n🚨 NOAA Alert: Geomagnetic K-index of 5\n\nThere's a little more speed in the solar wind! 🌬🌎\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261128T230216Z/image_1.jpg",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261128T200208Z",
       "facebook_id": "122129773857440979",
       "published_at": "2026-11-28T20:02:08.510821+00:00",
@@ -9472,23 +9489,6 @@
           "type": "image",
           "url": "/media/feed/20261014T130046Z/image_1.png",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261014T100044Z",
-      "facebook_id": "122120529993440979",
-      "published_at": "2026-10-14T10:00:44.602182+00:00",
-      "published_display": "October 14, 2026 · 6:00 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 14, 2026\n\n🔆️ Solar activity: Low (B6.8​)\n🔥 Latest solar flare: C1.1 (Peaked October 14, 2026 at 03:56 UTC)\n💨 Solar wind speed: 561 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nNow that's some wind! 💨🚀👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.8​)\n🔥 Latest solar flare: C1.1 (Peaked October 14, 2026 at 03:56 UTC)\n💨 Solar wind speed: 561 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nNow that's some wind! 💨🚀👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261014T100044Z/image_1.png",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

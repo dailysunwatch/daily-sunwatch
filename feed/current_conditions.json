@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T20:02:16.756627+00:00",
-  "updated_display": "November 28, 2026 at 3:02 PM EST",
+  "updated_at": "2026-11-28T23:02:24.247154+00:00",
+  "updated_display": "November 28, 2026 at 6:02 PM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -12,19 +12,19 @@
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "542 km/s · Elevated"
+      "value": "528 km/s · Elevated"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "3.67 · Unsettled"
+      "value": "4.67 · Active"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
-      "value": "Extended Warning: Geomagnetic K-index of 4 expected"
+      "value": "Alert: Geomagnetic K-index of 5"
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "-3.1 nT · Normal"
+      "value": "N/A"
     },
     "active_regions": {
       "label": "Active Regions",
@@ -40,7 +40,7 @@
     },
     "aurora": {
       "label": "Aurora",
-      "value": "No watch conditions"
+      "value": "Elevated ingredients"
     }
   }
 }

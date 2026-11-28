@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261128T230549Z",
+      "facebook_id": "122129790375440979",
+      "published_at": "2026-11-28T23:05:49.376793+00:00",
+      "published_display": "November 28, 2026 · 6:05 PM EST",
+      "type": "aurora_watch",
+      "title": "Aurora Watch",
+      "text": "🌌 Aurora Watch — November 28, 2026\n\nThe geomagnetic ingredients are coming together: elevated Kp and faster solar wind have Sunny's attention.\n\n🌎 Kp: 4.67 (Elevated)\n💨 Solar wind: 528 km/s (Elevated)\n🚨 NOAA: ALERT: Geomagnetic K-index of 5\n☀️ Solar driver context: CH-HSS\n\nOkay, this could get pretty. 👀✨\n\nAurora visibility still depends on location, darkness, cloud cover, and how the magnetic field evolves from here. ✨\n\nImage: NOAA SWPC — OVATION Aurora Forecast\nData: NOAA Space Weather Prediction Center",
+      "display_text": "The geomagnetic ingredients are coming together: elevated Kp and faster solar wind have Sunny's attention.\n\n🌎 Kp: 4.67 (Elevated)\n💨 Solar wind: 528 km/s (Elevated)\n🚨 NOAA: ALERT: Geomagnetic K-index of 5\n☀️ Solar driver context: CH-HSS\n\nOkay, this could get pretty. 👀✨\n\nAurora visibility still depends on location, darkness, cloud cover, and how the magnetic field evolves from here. ✨\n\nImage: NOAA SWPC — OVATION Aurora Forecast\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261128T230549Z/image_1.jpg",
+          "alt": "NOAA SWPC OVATION Aurora Forecast"
+        }
+      ]
+    },
+    {
       "id": "20261128T230416Z",
       "facebook_id": "1170345462837861_122129790285440979",
       "published_at": "2026-11-28T23:04:16.551244+00:00",
@@ -9473,17 +9490,6 @@
       "title": "Sunspot Watch",
       "text": "☀️ Sunspot Watch — October 14, 2026\n\nNOAA Active Region 4551 stands out on the visible solar disk today as a rapidly developing sunspot group.\n\n📍 Location: S15E07\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunspots noted! ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
       "display_text": "NOAA Active Region 4551 stands out on the visible solar disk today as a rapidly developing sunspot group.\n\n📍 Location: S15E07\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunspots noted! ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "media": []
-    },
-    {
-      "id": "20261014T130251Z",
-      "facebook_id": "1170345462837861_122120555697440979",
-      "published_at": "2026-10-14T13:02:51.057298+00:00",
-      "published_display": "October 14, 2026 · 9:02 AM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nSavannah, GA — 86°F and Foggy 🌫️",
-      "display_text": "Savannah, GA — 86°F and Foggy 🌫️",
       "media": []
     }
   ]

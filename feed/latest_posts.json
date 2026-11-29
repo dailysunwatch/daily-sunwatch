@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261129T200206Z",
+      "facebook_id": "122129941677440979",
+      "published_at": "2026-11-29T20:02:06.014774+00:00",
+      "published_display": "November 29, 2026 · 3:02 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — November 29, 2026\n\nConditions are quiet, so Sunny decided to take a look at the Sun’s outer corona.\n\nWe're watching the corona today!\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Conditions are quiet, so Sunny decided to take a look at the Sun’s outer corona.\n\nWe're watching the corona today!\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261129T200206Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261129T180109Z",
       "facebook_id": "122129924211440979",
       "published_at": "2026-11-29T18:01:09.657073+00:00",
@@ -9486,17 +9503,6 @@
           "alt": "Nighttime Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261014T220234Z",
-      "facebook_id": "1170345462837861_122120634729440979",
-      "published_at": "2026-10-14T22:02:34.248962+00:00",
-      "published_display": "October 14, 2026 · 6:02 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nBaltimore, MD — 87°F and Mostly Sunny 🌤️",
-      "display_text": "Baltimore, MD — 87°F and Mostly Sunny 🌤️",
-      "media": []
     }
   ]
 }

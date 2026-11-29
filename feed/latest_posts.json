@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261129T050220Z",
+      "facebook_id": "122129824401440979",
+      "published_at": "2026-11-29T05:02:20.072734+00:00",
+      "published_display": "November 29, 2026 · 12:02 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch",
+      "text": "🌙 Midnight Sunwatch — November 29, 2026\n\n🔆️ Solar activity: Low (B3.5)\n🔥 Latest solar flare: B5.0 (Peaked November 29, 2026 at 02:57 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nPlease remember not to look directly at me. 💛\n\nA broad coronal-hole region stands out on today’s Sun, alongside several modest bright active areas.\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B3.5)\n🔥 Latest solar flare: B5.0 (Peaked November 29, 2026 at 02:57 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nPlease remember not to look directly at me. 💛\n\nA broad coronal-hole region stands out on today’s Sun, alongside several modest bright active areas.\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261129T050220Z/image_1.jpg",
+          "alt": "Midnight Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261128T230549Z",
       "facebook_id": "122129790375440979",
       "published_at": "2026-11-28T23:05:49.376793+00:00",
@@ -9480,17 +9497,6 @@
           "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
         }
       ]
-    },
-    {
-      "id": "20261014T130459Z",
-      "facebook_id": "1170345462837861_122120556009440979",
-      "published_at": "2026-10-14T13:04:59.862877+00:00",
-      "published_display": "October 14, 2026 · 9:04 AM EDT",
-      "type": "sunspot_watch",
-      "title": "Sunspot Watch",
-      "text": "☀️ Sunspot Watch — October 14, 2026\n\nNOAA Active Region 4551 stands out on the visible solar disk today as a rapidly developing sunspot group.\n\n📍 Location: S15E07\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunspots noted! ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "display_text": "NOAA Active Region 4551 stands out on the visible solar disk today as a rapidly developing sunspot group.\n\n📍 Location: S15E07\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunspots noted! ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "media": []
     }
   ]
 }

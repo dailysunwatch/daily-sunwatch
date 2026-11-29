@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261129T180109Z",
+      "facebook_id": "122129924211440979",
+      "published_at": "2026-11-29T18:01:09.657073+00:00",
+      "published_display": "November 29, 2026 · 1:01 PM EST",
+      "type": "lunch_break",
+      "title": "Sunny's Lunch Break",
+      "text": "🥪 Sunny's Lunch Break — November 29, 2026\n\nSandwich secured.\n\nThis is what Sunny has his eyes on today:\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n💨 Peak solar wind: 648 km/s (Fast)\n\nSometimes Sunny gets his lunch a little late. The union will be hearing about this. 🥪✊\n\nSunny's always looking for new Lunch Break art! Reach out to connect! 🎨",
+      "display_text": "Sandwich secured.\n\nThis is what Sunny has his eyes on today:\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n💨 Peak solar wind: 648 km/s (Fast)\n\nSometimes Sunny gets his lunch a little late. The union will be hearing about this. 🥪✊\n\nSunny's always looking for new Lunch Break art! Reach out to connect! 🎨",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261129T180109Z/image_1.png",
+          "alt": "Sunny's Lunch Break"
+        }
+      ]
+    },
+    {
       "id": "20261129T170219Z",
       "facebook_id": "1170345462837861_122129916075440979",
       "published_at": "2026-11-29T17:02:19.386683+00:00",
@@ -9480,23 +9497,6 @@
       "text": "🌎 East Coast Weather\n\nBaltimore, MD — 87°F and Mostly Sunny 🌤️",
       "display_text": "Baltimore, MD — 87°F and Mostly Sunny 🌤️",
       "media": []
-    },
-    {
-      "id": "20261014T220045Z",
-      "facebook_id": "122120634519440979",
-      "published_at": "2026-10-14T22:00:45.267426+00:00",
-      "published_display": "October 14, 2026 · 6:00 PM EDT",
-      "type": "sunwatch",
-      "title": "Evening Sunwatch",
-      "text": "🌇 Evening Sunwatch — October 14, 2026\n\n🔆️ Solar activity: Low (B5.7)\n🔥 Latest solar flare: C2.2 (Peaked October 14, 2026 at 15:57 UTC)\n🔥 Strongest recent flare: C6.9 (Peaked October 14, 2026 at 02:21 UTC)\n💨 Solar wind speed: 535 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nA little C-Class flare action! 💥🌎\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B5.7)\n🔥 Latest solar flare: C2.2 (Peaked October 14, 2026 at 15:57 UTC)\n🔥 Strongest recent flare: C6.9 (Peaked October 14, 2026 at 02:21 UTC)\n💨 Solar wind speed: 535 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nA little C-Class flare action! 💥🌎\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261014T220045Z/image_1.png",
-          "alt": "Evening Sunwatch image"
-        }
-      ]
     }
   ]
 }

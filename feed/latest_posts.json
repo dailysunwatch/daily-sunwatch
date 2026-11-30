@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261130T140208Z",
+      "facebook_id": "122130065007440979",
+      "published_at": "2026-11-30T14:02:08.474272+00:00",
+      "published_display": "November 30, 2026 · 9:02 AM EST",
+      "type": "sunwatch",
+      "title": "Morning Sunwatch",
+      "text": "☀️ Morning Sunwatch — November 30, 2026\n\n🔆️ Solar activity: Low (B3.3)\n🔥 Latest solar flare: B6.4 (Peaked November 30, 2026 at 09:00 UTC)\n💨 Solar wind speed: 390 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSatellites have some energetic company right now! 📡🔌🚀\n\nSeveral bright active regions and a broad coronal-hole feature are visible today, while the surrounding corona appears relatively quiet.\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B3.3)\n🔥 Latest solar flare: B6.4 (Peaked November 30, 2026 at 09:00 UTC)\n💨 Solar wind speed: 390 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSatellites have some energetic company right now! 📡🔌🚀\n\nSeveral bright active regions and a broad coronal-hole feature are visible today, while the surrounding corona appears relatively quiet.\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T140208Z/image_1.jpg",
+          "alt": "Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261130T110325Z",
       "facebook_id": "1170345462837861_122130044385440979",
       "published_at": "2026-11-30T11:03:25.536602+00:00",
@@ -9502,17 +9519,6 @@
           "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
         }
       ]
-    },
-    {
-      "id": "20261015T130507Z",
-      "facebook_id": "1170345462837861_122120728209440979",
-      "published_at": "2026-10-15T13:05:07.615730+00:00",
-      "published_display": "October 15, 2026 · 9:05 AM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nProvidence, RI — 62°F and Sunny ☀️",
-      "display_text": "Providence, RI — 62°F and Sunny ☀️",
-      "media": []
     }
   ]
 }

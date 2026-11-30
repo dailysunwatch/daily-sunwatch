@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261130T230210Z",
+      "facebook_id": "122130126795440979",
+      "published_at": "2026-11-30T23:02:10.641713+00:00",
+      "published_display": "November 30, 2026 · 6:02 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — November 30, 2026\n\n🔆️ Solar activity: Low (B3.1)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 329 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are getting energetic up there! 🛰🔌🌌\n\nA broad dark coronal-hole-like region is the Sun’s main visual feature today, alongside several modest active regions.\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B3.1)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 329 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are getting energetic up there! 🛰🔌🌌\n\nA broad dark coronal-hole-like region is the Sun’s main visual feature today, alongside several modest active regions.\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T230210Z/image_1.jpg",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261130T200210Z",
       "facebook_id": "122130111369440979",
       "published_at": "2026-11-30T20:02:10.612824+00:00",
@@ -9494,23 +9511,6 @@
           "type": "image",
           "url": "/media/feed/20261016T040053Z/image_1.png",
           "alt": "Midnight Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261016T010309Z",
-      "facebook_id": "122120801847440979",
-      "published_at": "2026-10-16T01:03:09.233525+00:00",
-      "published_display": "October 15, 2026 · 9:03 PM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 15, 2026\n\n🌒 Moon phase: Waxing Crescent\n💡 Illumination: 22%\n🌌 Constellation: Ophiuchus\n📅 Next full moon: October 26, 2026\n\nanother pretty night~ 🌙🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌒 Moon phase: Waxing Crescent\n💡 Illumination: 22%\n🌌 Constellation: Ophiuchus\n📅 Next full moon: October 26, 2026\n\nanother pretty night~ 🌙🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T010309Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "20261130T170503Z",
+      "published_at": "2026-11-30T17:05:03.684603+00:00",
+      "published_display": "November 30, 2026 · 12:05 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather"
+    },
+    {
       "id": "20261130T170221Z",
       "published_at": "2026-11-30T17:02:21.989782+00:00",
       "published_display": "November 30, 2026 · 12:02 PM EST",

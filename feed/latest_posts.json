@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261130T180114Z",
+      "facebook_id": "122130096927440979",
+      "published_at": "2026-11-30T18:01:14.290512+00:00",
+      "published_display": "November 30, 2026 · 1:01 PM EST",
+      "type": "lunch_break",
+      "title": "Sunny's Lunch Break",
+      "text": "🥪 Sunny's Lunch Break — November 30, 2026\n\nHope everyone packed a lunch!\n\nHere's what I'm watching today:\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n💨 Peak solar wind: 464 km/s (Elevated)\n\nI'll be back after lunch!\n\nContact me to have your art featured during Sunny's Lunch Break! 🎨",
+      "display_text": "Hope everyone packed a lunch!\n\nHere's what I'm watching today:\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n💨 Peak solar wind: 464 km/s (Elevated)\n\nI'll be back after lunch!\n\nContact me to have your art featured during Sunny's Lunch Break! 🎨",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T180114Z/image_1.png",
+          "alt": "Sunny's Lunch Break"
+        }
+      ]
+    },
+    {
       "id": "20261130T170503Z",
       "facebook_id": "1170345462837861_122130091017440979",
       "published_at": "2026-11-30T17:05:03.684603+00:00",
@@ -9496,17 +9513,6 @@
           "alt": "Nighttime Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261015T220339Z",
-      "facebook_id": "1170345462837861_122120786451440979",
-      "published_at": "2026-10-15T22:03:39.304702+00:00",
-      "published_display": "October 15, 2026 · 6:03 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nBurlington, VT — 54°F and Sunny ☀️",
-      "display_text": "Burlington, VT — 54°F and Sunny ☀️",
-      "media": []
     }
   ]
 }

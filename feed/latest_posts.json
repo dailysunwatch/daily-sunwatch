@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261130T200210Z",
+      "facebook_id": "122130111369440979",
+      "published_at": "2026-11-30T20:02:10.612824+00:00",
+      "published_display": "November 30, 2026 · 3:02 PM EST",
+      "type": "sunwatch",
+      "title": "Afternoon Sunwatch",
+      "text": "☀️ Afternoon Sunwatch — November 30, 2026\n\n🔆️ Solar activity: Low (B3.4)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 348 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are buzzing a bit in near-Earth space! 📡⚡🚀\n\nSolar imagery shows a prominent dark coronal-hole-like region alongside several bright active regions, while the coronagraph view appears routine.\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B3.4)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 348 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are buzzing a bit in near-Earth space! 📡⚡🚀\n\nSolar imagery shows a prominent dark coronal-hole-like region alongside several bright active regions, while the coronagraph view appears routine.\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T200210Z/image_1.jpg",
+          "alt": "Afternoon Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261130T180114Z",
       "facebook_id": "122130096927440979",
       "published_at": "2026-11-30T18:01:14.290512+00:00",
@@ -9494,23 +9511,6 @@
           "type": "image",
           "url": "/media/feed/20261016T010309Z/image_1.jpg",
           "alt": "Moony Moonwatch lunar observation"
-        }
-      ]
-    },
-    {
-      "id": "20261016T010059Z",
-      "facebook_id": "122120801505440979",
-      "published_at": "2026-10-16T01:00:59.470057+00:00",
-      "published_display": "October 15, 2026 · 9:00 PM EDT",
-      "type": "sunwatch",
-      "title": "Nighttime Sunwatch",
-      "text": "🌕 Nighttime Sunwatch — October 15, 2026\n\n🔆️ Solar activity: Low (B8.9)\n🔥 Latest solar flare: C3.1 (Peaked October 16, 2026 at 00:19 UTC)\n🔥 Strongest recent flare: C4.9 (Peaked October 15, 2026 at 15:55 UTC)\n💨 Solar wind speed: 445 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nA quick flare from the Sun! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B8.9)\n🔥 Latest solar flare: C3.1 (Peaked October 16, 2026 at 00:19 UTC)\n🔥 Strongest recent flare: C4.9 (Peaked October 15, 2026 at 15:55 UTC)\n💨 Solar wind speed: 445 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nA quick flare from the Sun! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T010059Z/image_1.png",
-          "alt": "Nighttime Sunwatch image"
         }
       ]
     }

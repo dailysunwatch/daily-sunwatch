@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "20261130T110325Z",
+      "facebook_id": "1170345462837861_122130044385440979",
+      "published_at": "2026-11-30T11:03:25.536602+00:00",
+      "published_display": "November 30, 2026 · 6:03 AM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch",
+      "text": "☀️ Sunspot Watch — November 30, 2026\n\nNOAA Active Region 4584 stands out on the visible solar disk today as an unusually spot-rich active region.\n\n📍 Location: S08E28\n☀️ Region: AR 4584\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSunny is checking out the sunspots.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "display_text": "NOAA Active Region 4584 stands out on the visible solar disk today as an unusually spot-rich active region.\n\n📍 Location: S08E28\n☀️ Region: AR 4584\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSunny is checking out the sunspots.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T110325Z/image_1.jpg",
+          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4584"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T110325Z/image_2.jpg",
+          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4584"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261130T110325Z/image_3.jpg",
+          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4584"
+        }
+      ]
+    },
+    {
       "id": "20261130T110207Z",
       "facebook_id": "122130043803440979",
       "published_at": "2026-11-30T11:02:07.918074+00:00",
@@ -9485,17 +9512,6 @@
       "title": "East Coast Weather",
       "text": "🌎 East Coast Weather\n\nProvidence, RI — 62°F and Sunny ☀️",
       "display_text": "Providence, RI — 62°F and Sunny ☀️",
-      "media": []
-    },
-    {
-      "id": "20261015T130328Z",
-      "facebook_id": "1170345462837861_122120728077440979",
-      "published_at": "2026-10-15T13:03:28.816216+00:00",
-      "published_display": "October 15, 2026 · 9:03 AM EDT",
-      "type": "sunspot_watch",
-      "title": "Sunspot Watch",
-      "text": "☀️ Sunspot Watch — October 15, 2026\n\nSunny is taking a closer look at NOAA Active Region 4551, where a particularly prominent sunspot group is showing up on the solar disk.\n\n📍 Location: S15W05\n☀️ Region: AR 4551\n🔥 Recent activity: 1 C-class flare\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "display_text": "Sunny is taking a closer look at NOAA Active Region 4551, where a particularly prominent sunspot group is showing up on the solar disk.\n\n📍 Location: S15W05\n☀️ Region: AR 4551\n🔥 Recent activity: 1 C-class flare\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImage: N/A\nData: NOAA Space Weather Prediction Center + NASA SDO",
       "media": []
     }
   ]

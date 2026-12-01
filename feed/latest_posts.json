@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261201T050428Z",
+      "facebook_id": "122130160287440979",
+      "published_at": "2026-12-01T05:04:28.312562+00:00",
+      "published_display": "December 1, 2026 · 12:04 AM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 01, 2026\n\n🌘 Moon phase: Waning Crescent\n💡 Illumination: 47%\n🌌 Constellation: Leo ♌\n📅 Next full moon: December 24, 2026\n\njust a little crescent left c: 💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌘 Moon phase: Waning Crescent\n💡 Illumination: 47%\n🌌 Constellation: Leo ♌\n📅 Next full moon: December 24, 2026\n\njust a little crescent left c: 💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261201T050428Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261201T050208Z",
       "facebook_id": "122130159921440979",
       "published_at": "2026-12-01T05:02:08.205201+00:00",
@@ -9494,23 +9511,6 @@
           "type": "image",
           "url": "/media/feed/20261016T160124Z/image_6.png",
           "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
-        }
-      ]
-    },
-    {
-      "id": "20261016T143452Z",
-      "facebook_id": null,
-      "published_at": "2026-10-16T14:34:52.717765+00:00",
-      "published_display": "October 16, 2026 · 10:34 AM EDT",
-      "type": "site_update",
-      "title": "☀️ Daily Sunwatch Update — SDO Images Restored!",
-      "text": "After being unavailable since September 21, NASA's Solar Dynamics Observatory (SDO) imagery is back online!\n\nSunny has resumed his normal mix of NASA SDO and NOAA GOES SUVI imagery for his daily solar observations.\n\nWelcome back, SDO! ☀️♥️",
-      "display_text": "After being unavailable since September 21, NASA's Solar Dynamics Observatory (SDO) imagery is back online!\n\nSunny has resumed his normal mix of NASA SDO and NOAA GOES SUVI imagery for his daily solar observations.\n\nWelcome back, SDO! ☀️♥️",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T143452Z/image_1.jpg",
-          "alt": "☀️ Daily Sunwatch Update — SDO Images Restored! image"
         }
       ]
     }

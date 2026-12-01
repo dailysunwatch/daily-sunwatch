@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261201T050208Z",
+      "facebook_id": "122130159921440979",
+      "published_at": "2026-12-01T05:02:08.205201+00:00",
+      "published_display": "December 1, 2026 · 12:02 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch",
+      "text": "🌙 Midnight Sunwatch — December 01, 2026\n\n🔆️ Solar activity: Low (B3.8​)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 322 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSatellites have some energetic company right now! 🛰🔌🌌\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B3.8​)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 322 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSatellites have some energetic company right now! 🛰🔌🌌\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261201T050208Z/image_1.png",
+          "alt": "Midnight Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261201T020348Z",
       "facebook_id": "122130143157440979",
       "published_at": "2026-12-01T02:03:48.746822+00:00",
@@ -9494,23 +9511,6 @@
           "type": "image",
           "url": "/media/feed/20261016T143452Z/image_1.jpg",
           "alt": "☀️ Daily Sunwatch Update — SDO Images Restored! image"
-        }
-      ]
-    },
-    {
-      "id": "20261016T130111Z",
-      "facebook_id": "122120874633440979",
-      "published_at": "2026-10-16T13:01:11.182168+00:00",
-      "published_display": "October 16, 2026 · 9:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Morning Sunwatch",
-      "text": "☀️ Morning Sunwatch — October 16, 2026\n\n🔆️ Solar activity: Moderate (C1.8​)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n🔥 Strongest recent flare: C4.9 (Peaked October 15, 2026 at 15:55 UTC)\n💨 Solar wind speed: 438 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nLittle flare from the Sun! 🔥🚀\n\nA broad coronal-hole-like region and two bright active regions stand out in today’s solar images, with only limited sunspot coverage.\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Moderate (C1.8​)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n🔥 Strongest recent flare: C4.9 (Peaked October 15, 2026 at 15:55 UTC)\n💨 Solar wind speed: 438 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nLittle flare from the Sun! 🔥🚀\n\nA broad coronal-hole-like region and two bright active regions stand out in today’s solar images, with only limited sunspot coverage.\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T130111Z/image_1.jpg",
-          "alt": "Morning Sunwatch image"
         }
       ]
     }

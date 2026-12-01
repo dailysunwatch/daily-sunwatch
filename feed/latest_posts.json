@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261201T200215Z",
+      "facebook_id": "122130266289440979",
+      "published_at": "2026-12-01T20:02:15.084953+00:00",
+      "published_display": "December 1, 2026 · 3:02 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — December 01, 2026\n\nSolar activity has been elevated today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C1.2\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Solar activity has been elevated today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C1.2\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261201T200215Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261201T170218Z",
       "facebook_id": "1170345462837861_122130244245440979",
       "published_at": "2026-12-01T17:02:18.875211+00:00",
@@ -9500,23 +9517,6 @@
           "type": "image",
           "url": "/media/feed/20261016T190354Z/image_3.jpg",
           "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4551"
-        }
-      ]
-    },
-    {
-      "id": "20261016T190111Z",
-      "facebook_id": "122120917617440979",
-      "published_at": "2026-10-16T19:01:11.037625+00:00",
-      "published_display": "October 16, 2026 · 3:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Afternoon Sunwatch",
-      "text": "☀️ Afternoon Sunwatch — October 16, 2026\n\n🔆️ Solar activity: Moderate (C1.3)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic electrons are elevated around Earth! 🛰⚡💡🌞\n\nA prominent elongated coronal hole crosses the southern-central disk alongside two visible active regions; no clear large outward structure appears in the coronagraph.\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Moderate (C1.3)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic electrons are elevated around Earth! 🛰⚡💡🌞\n\nA prominent elongated coronal hole crosses the southern-central disk alongside two visible active regions; no clear large outward structure appears in the coronagraph.\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T190111Z/image_1.png",
-          "alt": "Afternoon Sunwatch image"
         }
       ]
     }

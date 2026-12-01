@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261201T110208Z",
+      "facebook_id": "122130197985440979",
+      "published_at": "2026-12-01T11:02:08.182539+00:00",
+      "published_display": "December 1, 2026 · 6:02 AM EST",
+      "type": "sunwatch",
+      "title": "Early Morning Sunwatch",
+      "text": "🌅 Early Morning Sunwatch — December 01, 2026\n\n🔆️ Solar activity: Low (B5.2)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 342 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are getting energetic up there! 🛰🔋🌎\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.2)\n🔥 Latest solar flare: B5.3 (Peaked November 30, 2026 at 18:11 UTC)\n💨 Solar wind speed: 342 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are getting energetic up there! 🛰🔋🌎\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261201T110208Z/image_1.png",
+          "alt": "Early Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261201T050428Z",
       "facebook_id": "122130160287440979",
       "published_at": "2026-12-01T05:04:28.312562+00:00",
@@ -9471,48 +9488,6 @@
       "text": "🌎 East Coast Weather\n\nAtlanta, GA — 84°F and Sunny ☀️",
       "display_text": "Atlanta, GA — 84°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261016T160124Z",
-      "facebook_id": "1170345462837861_122120898039440979",
-      "published_at": "2026-10-16T16:01:24.070528+00:00",
-      "published_display": "October 16, 2026 · 12:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Midday Sunwatch",
-      "text": "🌤️ Midday Sunwatch — October 16, 2026\n\n🔆️ Solar activity: Low (B8.4)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n💨 Solar wind speed: 451 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰💡🌎\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B8.4)\n🔥 Latest solar flare: C1.4 (Peaked October 16, 2026 at 11:08 UTC)\n💨 Solar wind speed: 451 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰💡🌎\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_1.png",
-          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_2.png",
-          "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_3.png",
-          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_4.png",
-          "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_5.png",
-          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261016T160124Z/image_6.png",
-          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
-        }
-      ]
     }
   ]
 }

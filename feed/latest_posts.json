@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261202T170359Z",
+      "facebook_id": "1170345462837861_122130448371440979",
+      "published_at": "2026-12-02T17:03:59.854155+00:00",
+      "published_display": "December 2, 2026 · 12:03 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nMiami, FL — 83°F and Mostly Cloudy 🌥️",
+      "display_text": "Miami, FL — 83°F and Mostly Cloudy 🌥️",
+      "media": []
+    },
+    {
       "id": "20261202T170224Z",
       "facebook_id": "1170345462837861_122130445593440979",
       "published_at": "2026-12-02T17:02:24.784599+00:00",
@@ -9533,17 +9544,6 @@
           "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
         }
       ]
-    },
-    {
-      "id": "20261017T130323Z",
-      "facebook_id": "1170345462837861_122121050625440979",
-      "published_at": "2026-10-17T13:03:23.722087+00:00",
-      "published_display": "October 17, 2026 · 9:03 AM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nBaltimore, MD — 56°F and Slight Chance of Rain 🌧️",
-      "display_text": "Baltimore, MD — 56°F and Slight Chance of Rain 🌧️",
-      "media": []
     }
   ]
 }

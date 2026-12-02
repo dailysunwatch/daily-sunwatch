@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261202T200210Z",
+      "facebook_id": "122130481431440979",
+      "published_at": "2026-12-02T20:02:10.161498+00:00",
+      "published_display": "December 2, 2026 · 3:02 PM EST",
+      "type": "sunwatch",
+      "title": "Afternoon Sunwatch",
+      "text": "☀️ Afternoon Sunwatch — December 02, 2026\n\n🔆️ Solar activity: Low (B7.7)\n🔥 Latest solar flare: C1.1 (Peaked December 02, 2026 at 18:38 UTC)\n🔥 Strongest recent flare: M1.1 (Peaked December 02, 2026 at 15:08 UTC)\n💨 Solar wind speed: 455 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThere goes a C-Class flare! 💥🌞\n\nImage: NOAA GOES-19 SUVI — 131 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B7.7)\n🔥 Latest solar flare: C1.1 (Peaked December 02, 2026 at 18:38 UTC)\n🔥 Strongest recent flare: M1.1 (Peaked December 02, 2026 at 15:08 UTC)\n💨 Solar wind speed: 455 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThere goes a C-Class flare! 💥🌞\n\nImage: NOAA GOES-19 SUVI — 131 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261202T200210Z/image_1.png",
+          "alt": "Afternoon Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261202T180117Z",
       "facebook_id": "122130466437440979",
       "published_at": "2026-12-02T18:01:17.627124+00:00",
@@ -9508,17 +9525,6 @@
           "alt": "Afternoon Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261017T160342Z",
-      "facebook_id": "1170345462837861_122121077709440979",
-      "published_at": "2026-10-17T16:03:42.936332+00:00",
-      "published_display": "October 17, 2026 · 12:03 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nPortland, ME — 48°F and Mostly Sunny 🌤️",
-      "display_text": "Portland, ME — 48°F and Mostly Sunny 🌤️",
-      "media": []
     }
   ]
 }

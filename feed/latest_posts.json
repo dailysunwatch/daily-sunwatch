@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261202T050431Z",
+      "facebook_id": "122130337317440979",
+      "published_at": "2026-12-02T05:04:31.203768+00:00",
+      "published_display": "December 2, 2026 · 12:04 AM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 02, 2026\n\n🌘 Moon phase: Waning Crescent\n💡 Illumination: 37%\n🌌 Constellation: Leo ♌\n📅 Next full moon: December 24, 2026\n\nmoony came to say hi!!! 🌕💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌘 Moon phase: Waning Crescent\n💡 Illumination: 37%\n🌌 Constellation: Leo ♌\n📅 Next full moon: December 24, 2026\n\nmoony came to say hi!!! 🌕💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261202T050431Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261202T050209Z",
       "facebook_id": "122130336669440979",
       "published_at": "2026-12-02T05:02:09.290542+00:00",
@@ -9496,23 +9513,6 @@
           "type": "image",
           "url": "/media/feed/20261017T010403Z/image_1.jpg",
           "alt": "Moony Moonwatch lunar observation"
-        }
-      ]
-    },
-    {
-      "id": "20261017T010110Z",
-      "facebook_id": "122120964489440979",
-      "published_at": "2026-10-17T01:01:10.665589+00:00",
-      "published_display": "October 16, 2026 · 9:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Nighttime Sunwatch",
-      "text": "🌕 Nighttime Sunwatch — October 16, 2026\n\n🔆️ Solar activity: Low (B7.1)\n🔥 Latest solar flare: B8.7 (Peaked October 17, 2026 at 00:48 UTC)\n🔥 Strongest recent flare: C6.0 (Peaked October 16, 2026 at 19:14 UTC)\n💨 Solar wind speed: 460 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSmall solar spark! 💥\n\nToday’s solar images show two visible active regions and a prominent elongated coronal-hole structure, while the outer corona appears streamer-dominated.\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B7.1)\n🔥 Latest solar flare: B8.7 (Peaked October 17, 2026 at 00:48 UTC)\n🔥 Strongest recent flare: C6.0 (Peaked October 16, 2026 at 19:14 UTC)\n💨 Solar wind speed: 460 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSmall solar spark! 💥\n\nToday’s solar images show two visible active regions and a prominent elongated coronal-hole structure, while the outer corona appears streamer-dominated.\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261017T010110Z/image_1.jpg",
-          "alt": "Nighttime Sunwatch image"
         }
       ]
     }

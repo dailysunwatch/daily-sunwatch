@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261203T230214Z",
+      "facebook_id": "122130685071440979",
+      "published_at": "2026-12-03T23:02:14.811880+00:00",
+      "published_display": "December 3, 2026 · 6:02 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — December 03, 2026\n\n🔆️ Solar activity: Low (B6.1)\n🔥 Latest solar flare: C1.0 (Peaked December 03, 2026 at 19:52 UTC)\n🔥 Strongest recent flare: M1.0 (Peaked December 03, 2026 at 05:20 UTC)\n💨 Solar wind speed: 394 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nLittle flare from the Sun! 🔥🌞\n\nSeveral bright active regions and broad dark coronal structures are visible today, with no clearly identifiable large outward feature in the coronagraph.\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.1)\n🔥 Latest solar flare: C1.0 (Peaked December 03, 2026 at 19:52 UTC)\n🔥 Strongest recent flare: M1.0 (Peaked December 03, 2026 at 05:20 UTC)\n💨 Solar wind speed: 394 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nLittle flare from the Sun! 🔥🌞\n\nSeveral bright active regions and broad dark coronal structures are visible today, with no clearly identifiable large outward feature in the coronagraph.\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T230214Z/image_1.jpg",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261203T200210Z",
       "facebook_id": "122130661653440979",
       "published_at": "2026-12-03T20:02:10.041976+00:00",
@@ -9502,33 +9519,6 @@
       "text": "🌎 East Coast Weather\n\nRichmond, VA — 60°F and Sunny ☀️",
       "display_text": "Richmond, VA — 60°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261018T160301Z",
-      "facebook_id": "1170345462837861_122121252639440979",
-      "published_at": "2026-10-18T16:03:01.127655+00:00",
-      "published_display": "October 18, 2026 · 12:03 PM EDT",
-      "type": "sunspot_watch",
-      "title": "Sunspot Watch",
-      "text": "☀️ Sunspot Watch — October 18, 2026\n\nA prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4551.\n\n📍 Location: S16W46\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunny has spots. This seems unfair.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "display_text": "A prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4551.\n\n📍 Location: S16W46\n☀️ Region: AR 4551\n🔥 Recent activity: 2 C-class flares\n\nSunny has spots. This seems unfair.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160301Z/image_1.jpg",
-          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4551"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160301Z/image_2.jpg",
-          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4551"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160301Z/image_3.jpg",
-          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4551"
-        }
-      ]
     }
   ]
 }

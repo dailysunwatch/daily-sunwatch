@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "20261203T170217Z",
+      "facebook_id": "1170345462837861_122130641073440979",
+      "published_at": "2026-12-03T17:02:17.847812+00:00",
+      "published_display": "December 3, 2026 · 12:02 PM EST",
+      "type": "sunwatch",
+      "title": "Midday Sunwatch",
+      "text": "🌤️ Midday Sunwatch — December 03, 2026\n\n🔆️ Solar activity: Low (B7.7)\n🔥 Latest solar flare: C1.0 (Peaked December 03, 2026 at 11:15 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSpace is throwing a little extra energy around today! 📡🔋🌌\n\nImages: NASA SDO/AIA — 193, 335, 171, 304, 131, 94 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B7.7)\n🔥 Latest solar flare: C1.0 (Peaked December 03, 2026 at 11:15 UTC)\n💨 Solar wind speed: 447 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nSpace is throwing a little extra energy around today! 📡🔋🌌\n\nImages: NASA SDO/AIA — 193, 335, 171, 304, 131, 94 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_1.jpg",
+          "alt": "NASA SDO/AIA 193 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_2.jpg",
+          "alt": "NASA SDO/AIA 335 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_3.jpg",
+          "alt": "NASA SDO/AIA 171 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_4.jpg",
+          "alt": "NASA SDO/AIA 304 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_5.jpg",
+          "alt": "NASA SDO/AIA 131 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T170217Z/image_6.jpg",
+          "alt": "NASA SDO/AIA 94 Å solar image used by Daily Sunwatch"
+        }
+      ]
+    },
+    {
       "id": "20261203T140425Z",
       "facebook_id": "1170345462837861_122130617169440979",
       "published_at": "2026-12-03T14:04:25.369860+00:00",
@@ -9516,23 +9558,6 @@
           "type": "image",
           "url": "/media/feed/20261018T130104Z/image_1.jpg",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261018T100119Z",
-      "facebook_id": "122121205995440979",
-      "published_at": "2026-10-18T10:01:19.228516+00:00",
-      "published_display": "October 18, 2026 · 6:01 AM EDT",
-      "type": "coronagraph_watch",
-      "title": "Coronagraph Watch",
-      "text": "🔭 Coronagraph Watch — October 18, 2026\n\nThe Sun has been active today, so Sunny is checking in on the outer corona.\n\n🔥 Strongest recent flare: C3.7\n\nSunny is watching the corona. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
-      "display_text": "The Sun has been active today, so Sunny is checking in on the outer corona.\n\n🔥 Strongest recent flare: C3.7\n\nSunny is watching the corona. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T100119Z/image_1.jpg",
-          "alt": "Coronagraph Watch image"
         }
       ]
     }

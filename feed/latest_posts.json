@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261203T110210Z",
+      "facebook_id": "122130595875440979",
+      "published_at": "2026-12-03T11:02:10.092069+00:00",
+      "published_display": "December 3, 2026 · 6:02 AM EST",
+      "type": "sunwatch",
+      "title": "Early Morning Sunwatch",
+      "text": "🌅 Early Morning Sunwatch — December 03, 2026\n\n🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: C1.4 (Peaked December 03, 2026 at 10:11 UTC)\n🔥 Strongest recent flare: M1.1 (Peaked December 02, 2026 at 15:08 UTC)\n💨 Solar wind speed: 407 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nC-Class flare! 🔥🌎\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: C1.4 (Peaked December 03, 2026 at 10:11 UTC)\n🔥 Strongest recent flare: M1.1 (Peaked December 02, 2026 at 15:08 UTC)\n💨 Solar wind speed: 407 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nC-Class flare! 🔥🌎\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T110210Z/image_1.jpg",
+          "alt": "Early Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261203T050208Z",
       "facebook_id": "122130556053440979",
       "published_at": "2026-12-03T05:02:08.765861+00:00",
@@ -9512,23 +9529,6 @@
           "type": "image",
           "url": "/media/feed/20261018T040118Z/image_1.png",
           "alt": "Midnight Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261018T010110Z",
-      "facebook_id": "122121139575440979",
-      "published_at": "2026-10-18T01:01:10.378909+00:00",
-      "published_display": "October 17, 2026 · 9:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Nighttime Sunwatch",
-      "text": "🌕 Nighttime Sunwatch — October 17, 2026\n\n🔆️ Solar activity: Low (B7.4)\n🔥 Latest solar flare: C1.5 (Peaked October 17, 2026 at 23:26 UTC)\n🔥 Strongest recent flare: C2.8 (Peaked October 17, 2026 at 04:10 UTC)\n💨 Solar wind speed: 488 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nGot a little C-Class flare! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B7.4)\n🔥 Latest solar flare: C1.5 (Peaked October 17, 2026 at 23:26 UTC)\n🔥 Strongest recent flare: C2.8 (Peaked October 17, 2026 at 04:10 UTC)\n💨 Solar wind speed: 488 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nGot a little C-Class flare! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T010110Z/image_1.png",
-          "alt": "Nighttime Sunwatch image"
         }
       ]
     }

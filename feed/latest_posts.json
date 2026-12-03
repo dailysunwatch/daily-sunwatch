@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261203T200210Z",
+      "facebook_id": "122130661653440979",
+      "published_at": "2026-12-03T20:02:10.041976+00:00",
+      "published_display": "December 3, 2026 · 3:02 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — December 03, 2026\n\nSolar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: M1.0\n\nWe're watching the corona today!\n\nSeveral bright active-region complexes are visible across the solar disk, while the coronagraph shows a routine streamer pattern.\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Solar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: M1.0\n\nWe're watching the corona today!\n\nSeveral bright active-region complexes are visible across the solar disk, while the coronagraph shows a routine streamer pattern.\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261203T200210Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261203T170527Z",
       "facebook_id": "1170345462837861_122130642357440979",
       "published_at": "2026-12-03T17:05:27.731790+00:00",
@@ -9510,48 +9527,6 @@
           "type": "image",
           "url": "/media/feed/20261018T160301Z/image_3.jpg",
           "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4551"
-        }
-      ]
-    },
-    {
-      "id": "20261018T160130Z",
-      "facebook_id": "1170345462837861_122121251805440979",
-      "published_at": "2026-10-18T16:01:30.023590+00:00",
-      "published_display": "October 18, 2026 · 12:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Midday Sunwatch",
-      "text": "🌤️ Midday Sunwatch — October 18, 2026\n\n🔆️ Solar activity: Low (B6.7)\n🔥 Latest solar flare: B8.6 (Peaked October 18, 2026 at 14:42 UTC)\n🔥 Strongest recent flare: C3.7 (Peaked October 18, 2026 at 06:44 UTC)\n💨 Solar wind speed: 427 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nA little flare showed up! 💥\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.7)\n🔥 Latest solar flare: B8.6 (Peaked October 18, 2026 at 14:42 UTC)\n🔥 Strongest recent flare: C3.7 (Peaked October 18, 2026 at 06:44 UTC)\n💨 Solar wind speed: 427 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nA little flare showed up! 💥\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_1.png",
-          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_2.png",
-          "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_3.png",
-          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_4.png",
-          "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_5.png",
-          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T160130Z/image_6.png",
-          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
         }
       ]
     }

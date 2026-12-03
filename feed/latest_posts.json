@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261203T140425Z",
+      "facebook_id": "1170345462837861_122130617169440979",
+      "published_at": "2026-12-03T14:04:25.369860+00:00",
+      "published_display": "December 3, 2026 · 9:04 AM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nManchester, NH — 53°F and Mostly Sunny 🌤️",
+      "display_text": "Manchester, NH — 53°F and Mostly Sunny 🌤️",
+      "media": []
+    },
+    {
       "id": "20261203T140211Z",
       "facebook_id": "122130616395440979",
       "published_at": "2026-12-03T14:02:11.587598+00:00",
@@ -9522,23 +9533,6 @@
           "type": "image",
           "url": "/media/feed/20261018T100119Z/image_1.jpg",
           "alt": "Coronagraph Watch image"
-        }
-      ]
-    },
-    {
-      "id": "20261018T070109Z",
-      "facebook_id": "122121185523440979",
-      "published_at": "2026-10-18T07:01:09.264755+00:00",
-      "published_display": "October 18, 2026 · 3:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Nighttime Sunwatch",
-      "text": "🌕 Nighttime Sunwatch — October 18, 2026\n\n🔆️ Solar activity: Moderate (C2.4)\n🔥 Latest solar flare: C3.4 (Peaked October 18, 2026 at 03:53 UTC)\n💨 Solar wind speed: 518 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThe Sun just gave us a little flare! 💥🚀\n\nThe Sun shows two clear sunspot groups and bright active-region emission, while the coronagraph shows no unambiguous large outward structure.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Moderate (C2.4)\n🔥 Latest solar flare: C3.4 (Peaked October 18, 2026 at 03:53 UTC)\n💨 Solar wind speed: 518 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThe Sun just gave us a little flare! 💥🚀\n\nThe Sun shows two clear sunspot groups and bright active-region emission, while the coronagraph shows no unambiguous large outward structure.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T070109Z/image_1.png",
-          "alt": "Nighttime Sunwatch image"
         }
       ]
     }

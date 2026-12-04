@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T05:02:18.332051+00:00",
-  "updated_display": "December 4, 2026 at 12:02 AM EST",
+  "updated_at": "2026-12-04T08:02:26.604499+00:00",
+  "updated_display": "December 4, 2026 at 3:02 AM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -12,11 +12,11 @@
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "577 km/s · Fast"
+      "value": "501 km/s · Elevated"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "2.33 · Quiet"
+      "value": "3.33 · Unsettled"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
@@ -24,11 +24,11 @@
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "+4.3 nT · Normal"
+      "value": "+4.5 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",
-      "value": "6 Earth-facing"
+      "value": "7 Earth-facing"
     },
     "coronal_hole_hss": {
       "label": "Coronal Hole / HSS",

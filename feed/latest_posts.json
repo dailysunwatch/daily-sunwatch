@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261204T080216Z",
+      "facebook_id": "122130737595440979",
+      "published_at": "2026-12-04T08:02:16.249814+00:00",
+      "published_display": "December 4, 2026 · 3:02 AM EST",
+      "type": "sunwatch",
+      "title": "Nighttime Sunwatch",
+      "text": "🌕 Nighttime Sunwatch — December 04, 2026\n\n🔆️ Solar activity: Low (B6.0)\n🔥 Latest solar flare: B8.5 (Peaked December 04, 2026 at 01:26 UTC)\n💨 Solar wind speed: 501 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nBz can change quickly, sometimes flipping between northward and southward in minutes. That's why real-time solar-wind measurements are useful. 🧲💛\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.0)\n🔥 Latest solar flare: B8.5 (Peaked December 04, 2026 at 01:26 UTC)\n💨 Solar wind speed: 501 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nBz can change quickly, sometimes flipping between northward and southward in minutes. That's why real-time solar-wind measurements are useful. 🧲💛\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T080216Z/image_1.png",
+          "alt": "Nighttime Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261204T050209Z",
       "facebook_id": "122130717141440979",
       "published_at": "2026-12-04T05:02:09.311590+00:00",
@@ -9508,23 +9525,6 @@
       "text": "🌎 East Coast Weather\n\nAlbany, NY — 56°F and Sunny ☀️",
       "display_text": "Albany, NY — 56°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261018T220108Z",
-      "facebook_id": "122121286839440979",
-      "published_at": "2026-10-18T22:01:08.428351+00:00",
-      "published_display": "October 18, 2026 · 6:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Evening Sunwatch",
-      "text": "🌇 Evening Sunwatch — October 18, 2026\n\n🔆️ Solar activity: Low (B8.4)\n🔥 Latest solar flare: C2.1 (Peaked October 18, 2026 at 19:17 UTC)\n🔥 Strongest recent flare: C3.7 (Peaked October 18, 2026 at 06:44 UTC)\n💨 Solar wind speed: 420 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nSunny caught a C-Class flare! 💥🌌\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B8.4)\n🔥 Latest solar flare: C2.1 (Peaked October 18, 2026 at 19:17 UTC)\n🔥 Strongest recent flare: C3.7 (Peaked October 18, 2026 at 06:44 UTC)\n💨 Solar wind speed: 420 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nSunny caught a C-Class flare! 💥🌌\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261018T220108Z/image_1.jpg",
-          "alt": "Evening Sunwatch image"
-        }
-      ]
     }
   ]
 }

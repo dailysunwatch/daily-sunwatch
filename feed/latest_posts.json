@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "20261204T170250Z",
+      "facebook_id": "1170345462837861_122130808803440979",
+      "published_at": "2026-12-04T17:02:50.243642+00:00",
+      "published_display": "December 4, 2026 · 12:02 PM EST",
+      "type": "sunwatch",
+      "title": "Midday Sunwatch",
+      "text": "🌤️ Midday Sunwatch — December 04, 2026\n\n🔆️ Solar activity: Low (B6.4)\n🔥 Latest solar flare: C1.4 (Peaked December 04, 2026 at 15:06 UTC)\n🔥 Strongest recent flare: C1.4 (Peaked December 03, 2026 at 23:57 UTC)\n💨 Solar wind speed: 516 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nGot a little C-Class flare! 💥🌎\n\nImages: NASA SDO/AIA — 193, 335, 171, 304, 131, 94 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.4)\n🔥 Latest solar flare: C1.4 (Peaked December 04, 2026 at 15:06 UTC)\n🔥 Strongest recent flare: C1.4 (Peaked December 03, 2026 at 23:57 UTC)\n💨 Solar wind speed: 516 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nGot a little C-Class flare! 💥🌎\n\nImages: NASA SDO/AIA — 193, 335, 171, 304, 131, 94 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_1.jpg",
+          "alt": "NASA SDO/AIA 193 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_2.jpg",
+          "alt": "NASA SDO/AIA 335 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_3.jpg",
+          "alt": "NASA SDO/AIA 171 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_4.jpg",
+          "alt": "NASA SDO/AIA 304 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_5.jpg",
+          "alt": "NASA SDO/AIA 131 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T170250Z/image_6.jpg",
+          "alt": "NASA SDO/AIA 94 Å solar image used by Daily Sunwatch"
+        }
+      ]
+    },
+    {
       "id": "20261204T140455Z",
       "facebook_id": "1170345462837861_122130787299440979",
       "published_at": "2026-12-04T14:04:55.234161+00:00",
@@ -9516,23 +9558,6 @@
           "type": "image",
           "url": "/media/feed/20261019T100109Z/image_1.jpg",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261019T040238Z",
-      "facebook_id": "122121321741440979",
-      "published_at": "2026-10-19T04:02:38.320203+00:00",
-      "published_display": "October 19, 2026 · 12:02 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 19, 2026\n\n🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 58%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\n*peeks at photo*\nit says waxing gibbous!! c: 🌔💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 58%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\n*peeks at photo*\nit says waxing gibbous!! c: 🌔💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T040238Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

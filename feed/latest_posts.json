@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261204T140209Z",
+      "facebook_id": "122130786663440979",
+      "published_at": "2026-12-04T14:02:09.881576+00:00",
+      "published_display": "December 4, 2026 · 9:02 AM EST",
+      "type": "sunwatch",
+      "title": "Morning Sunwatch",
+      "text": "☀️ Morning Sunwatch — December 04, 2026\n\n🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B8.8 (Peaked December 04, 2026 at 11:32 UTC)\n💨 Solar wind speed: 542 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nSolar wind is on the move. 🌫🌎\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B8.8 (Peaked December 04, 2026 at 11:32 UTC)\n💨 Solar wind speed: 542 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nSolar wind is on the move. 🌫🌎\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261204T140209Z/image_1.png",
+          "alt": "Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261204T110208Z",
       "facebook_id": "122130755757440979",
       "published_at": "2026-12-04T11:02:08.257887+00:00",
@@ -9522,23 +9539,6 @@
           "type": "image",
           "url": "/media/feed/20261019T040107Z/image_1.jpg",
           "alt": "Midnight Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261019T010233Z",
-      "facebook_id": "122121305865440979",
-      "published_at": "2026-10-19T01:02:33.911479+00:00",
-      "published_display": "October 18, 2026 · 9:02 PM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 18, 2026\n\n🌒 Moon phase: Waxing Crescent\n💡 Illumination: 48%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\ni'm getting bigger again~ c: 💕🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌒 Moon phase: Waxing Crescent\n💡 Illumination: 48%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\ni'm getting bigger again~ c: 💕🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T010233Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T02:02:17.842108+00:00",
-  "updated_display": "December 3, 2026 at 9:02 PM EST",
+  "updated_at": "2026-12-04T05:02:18.332051+00:00",
+  "updated_display": "December 4, 2026 at 12:02 AM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -12,19 +12,19 @@
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "422 km/s · Moderate"
+      "value": "577 km/s · Fast"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "0.67 · Quiet"
+      "value": "2.33 · Quiet"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
-      "value": "Continued Alert: Electron 2MeV Integral Flux exceeded 1,000pfu"
+      "value": "Warning: Geomagnetic K-index of 4 expected"
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "-5.3 nT · Southward"
+      "value": "+4.3 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",

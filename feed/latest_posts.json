@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261205T230204Z",
+      "facebook_id": "122131061067440979",
+      "published_at": "2026-12-05T23:02:04.028129+00:00",
+      "published_display": "December 5, 2026 · 6:02 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — December 05, 2026\n\n🔆️ Solar activity: Moderate (C1.6)\n🔥 Latest solar flare: B9.5 (Peaked December 05, 2026 at 08:58 UTC)\n💨 Solar wind speed: 381 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nThe Sun converts roughly 4 million metric tons of mass into energy every second. ☀️\n\nSeveral active regions and small sunspot groups are visible today, while the outer corona appears broadly streamer-like without a clear large transient.\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Moderate (C1.6)\n🔥 Latest solar flare: B9.5 (Peaked December 05, 2026 at 08:58 UTC)\n💨 Solar wind speed: 381 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nThe Sun converts roughly 4 million metric tons of mass into energy every second. ☀️\n\nSeveral active regions and small sunspot groups are visible today, while the outer corona appears broadly streamer-like without a clear large transient.\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261205T230204Z/image_1.png",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261205T200207Z",
       "facebook_id": "122131028745440979",
       "published_at": "2026-12-05T20:02:07.918314+00:00",
@@ -9557,23 +9574,6 @@
           "type": "image",
           "url": "/media/feed/20261020T100115Z/image_1.png",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261020T040304Z",
-      "facebook_id": "122121500127440979",
-      "published_at": "2026-10-20T04:03:04.183612+00:00",
-      "published_display": "October 20, 2026 · 12:03 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 20, 2026\n\n🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 67%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\n*stares at picture*\nmoony came to say hi!!! 🌙💗\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 67%\n🌌 Constellation: Capricornus ♑\n📅 Next full moon: October 26, 2026\n\n*stares at picture*\nmoony came to say hi!!! 🌙💗\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261020T040304Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

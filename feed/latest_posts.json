@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261205T050207Z",
+      "facebook_id": "122130878373440979",
+      "published_at": "2026-12-05T05:02:07.110985+00:00",
+      "published_display": "December 5, 2026 · 12:02 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch",
+      "text": "🌙 Midnight Sunwatch — December 05, 2026\n\n🔆️ Solar activity: Low (B5.7)\n🔥 Latest solar flare: C1.1 (Peaked December 05, 2026 at 00:06 UTC)\n🔥 Strongest recent flare: C1.5 (Peaked December 04, 2026 at 22:38 UTC)\n💨 Solar wind speed: 453 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nLittle burst of solar energy! 🔥🚀\n\nSeveral bright active regions and broad dark coronal structures are visible today, while sunspot coverage remains modest.\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.7)\n🔥 Latest solar flare: C1.1 (Peaked December 05, 2026 at 00:06 UTC)\n🔥 Strongest recent flare: C1.5 (Peaked December 04, 2026 at 22:38 UTC)\n💨 Solar wind speed: 453 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nLittle burst of solar energy! 🔥🚀\n\nSeveral bright active regions and broad dark coronal structures are visible today, while sunspot coverage remains modest.\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261205T050207Z/image_1.png",
+          "alt": "Midnight Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261205T020307Z",
       "facebook_id": "122130864621440979",
       "published_at": "2026-12-05T02:03:07.561026+00:00",
@@ -9534,38 +9551,6 @@
       "text": "🌎 East Coast Weather\n\nPhiladelphia, PA — 65°F and Sunny ☀️",
       "display_text": "Philadelphia, PA — 65°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261019T160143Z",
-      "facebook_id": "1170345462837861_122121406161440979",
-      "published_at": "2026-10-19T16:01:43.258266+00:00",
-      "published_display": "October 19, 2026 · 12:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Midday Sunwatch",
-      "text": "🌤️ Midday Sunwatch — October 19, 2026\n\n🔆️ Solar activity: Low (B6.9)\n🔥 Latest solar flare: C1.9 (Peaked October 19, 2026 at 14:29 UTC)\n🔥 Strongest recent flare: M1.6 (Peaked October 19, 2026 at 09:03 UTC)\n💨 Solar wind speed: 368 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nSunny hopes you're doing well! 💛🌎🤍\n\nImages: NOAA GOES-19 SUVI — 195, 171, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.9)\n🔥 Latest solar flare: C1.9 (Peaked October 19, 2026 at 14:29 UTC)\n🔥 Strongest recent flare: M1.6 (Peaked October 19, 2026 at 09:03 UTC)\n💨 Solar wind speed: 368 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nSunny hopes you're doing well! 💛🌎🤍\n\nImages: NOAA GOES-19 SUVI — 195, 171, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T160143Z/image_1.png",
-          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T160143Z/image_2.png",
-          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T160143Z/image_3.png",
-          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T160143Z/image_4.png",
-          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
-        }
-      ]
     }
   ]
 }

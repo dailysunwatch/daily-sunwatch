@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261205T140208Z",
+      "facebook_id": "122130967017440979",
+      "published_at": "2026-12-05T14:02:08.740012+00:00",
+      "published_display": "December 5, 2026 · 9:02 AM EST",
+      "type": "sunwatch",
+      "title": "Morning Sunwatch",
+      "text": "☀️ Morning Sunwatch — December 05, 2026\n\n🔆️ Solar activity: Very Low (Below A1.0...)\n🔥 Latest solar flare: B9.5 (Peaked December 05, 2026 at 08:58 UTC)\n💨 Solar wind speed: 415 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nWe're looking pretty quiet right now. 🌎🖤\n\nSeveral bright active regions and broad coronal-hole structures are visible today, while sunspot activity remains modest.\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Very Low (Below A1.0...)\n🔥 Latest solar flare: B9.5 (Peaked December 05, 2026 at 08:58 UTC)\n💨 Solar wind speed: 415 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nWe're looking pretty quiet right now. 🌎🖤\n\nSeveral bright active regions and broad coronal-hole structures are visible today, while sunspot activity remains modest.\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261205T140208Z/image_1.png",
+          "alt": "Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261205T110211Z",
       "facebook_id": "122130943719440979",
       "published_at": "2026-12-05T11:02:11.205227+00:00",
@@ -9548,23 +9565,6 @@
           "type": "image",
           "url": "/media/feed/20261019T220240Z/image_3.jpg",
           "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4551"
-        }
-      ]
-    },
-    {
-      "id": "20261019T220110Z",
-      "facebook_id": "122121463239440979",
-      "published_at": "2026-10-19T22:01:10.506768+00:00",
-      "published_display": "October 19, 2026 · 6:01 PM EDT",
-      "type": "coronagraph_watch",
-      "title": "Coronagraph Watch",
-      "text": "🔭 Coronagraph Watch — October 19, 2026\n\nSolar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: M1.6\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
-      "display_text": "Solar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: M1.6\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261019T220110Z/image_1.jpg",
-          "alt": "Coronagraph Watch image"
         }
       ]
     }

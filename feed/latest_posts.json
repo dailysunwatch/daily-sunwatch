@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261206T170353Z",
+      "facebook_id": "1170345462837861_122131216557440979",
+      "published_at": "2026-12-06T17:03:53.292506+00:00",
+      "published_display": "December 6, 2026 · 12:03 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nManchester, NH — 41°F and Mostly Cloudy 🌥️",
+      "display_text": "Manchester, NH — 41°F and Mostly Cloudy 🌥️",
+      "media": []
+    },
+    {
       "id": "20261206T170220Z",
       "facebook_id": "1170345462837861_122131215495440979",
       "published_at": "2026-12-06T17:02:20.524413+00:00",
@@ -9545,23 +9556,6 @@
           "type": "image",
           "url": "/media/feed/20261021T130116Z/image_1.jpg",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261021T100111Z",
-      "facebook_id": "122121730017440979",
-      "published_at": "2026-10-21T10:01:11.500690+00:00",
-      "published_display": "October 21, 2026 · 6:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 21, 2026\n\n🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: B8.1 (Peaked October 21, 2026 at 08:20 UTC)\n💨 Solar wind speed: 398 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSeveral compact active regions and small sunspot groups are visible today, while the coronagraph shows no obvious large outward structure.\n\nImage: NASA SDO/AIA — 131 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: B8.1 (Peaked October 21, 2026 at 08:20 UTC)\n💨 Solar wind speed: 398 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSeveral compact active regions and small sunspot groups are visible today, while the coronagraph shows no obvious large outward structure.\n\nImage: NASA SDO/AIA — 131 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261021T100111Z/image_1.jpg",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

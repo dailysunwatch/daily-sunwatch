@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "20261206T170220Z",
+      "facebook_id": "1170345462837861_122131215495440979",
+      "published_at": "2026-12-06T17:02:20.524413+00:00",
+      "published_display": "December 6, 2026 · 12:02 PM EST",
+      "type": "sunwatch",
+      "title": "Midday Sunwatch",
+      "text": "🌤️ Midday Sunwatch — December 06, 2026\n\n🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: C1.5 (Peaked December 05, 2026 at 22:54 UTC)\n💨 Solar wind speed: 424 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n\nSeveral active regions and a broad dark coronal-hole-like area are visible, while the coronagraph shows no clearly notable outward structure.\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: C1.5 (Peaked December 05, 2026 at 22:54 UTC)\n💨 Solar wind speed: 424 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n\nSeveral active regions and a broad dark coronal-hole-like area are visible, while the coronagraph shows no clearly notable outward structure.\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_1.png",
+          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_2.png",
+          "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_3.png",
+          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_4.png",
+          "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_5.png",
+          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T170220Z/image_6.png",
+          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
+        }
+      ]
+    },
+    {
       "id": "20261206T140524Z",
       "facebook_id": "1170345462837861_122131195431440979",
       "published_at": "2026-12-06T14:05:24.747656+00:00",
@@ -9520,23 +9562,6 @@
           "type": "image",
           "url": "/media/feed/20261021T100111Z/image_1.jpg",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261021T040110Z",
-      "facebook_id": "122121688041440979",
-      "published_at": "2026-10-21T04:01:10.637284+00:00",
-      "published_display": "October 21, 2026 · 12:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Midnight Sunwatch",
-      "text": "🌙 Midnight Sunwatch — October 21, 2026\n\n🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: B7.0 (Peaked October 21, 2026 at 03:33 UTC)\n💨 Solar wind speed: 393 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nNice and quiet out there. 💛\n\nSeveral active regions are bright in today’s solar images, with a noticeable limb prominence also visible.\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: B7.0 (Peaked October 21, 2026 at 03:33 UTC)\n💨 Solar wind speed: 393 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nNice and quiet out there. 💛\n\nSeveral active regions are bright in today’s solar images, with a noticeable limb prominence also visible.\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261021T040110Z/image_1.png",
-          "alt": "Midnight Sunwatch image"
         }
       ]
     }

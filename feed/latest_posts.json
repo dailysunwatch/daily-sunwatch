@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261206T230210Z",
+      "facebook_id": "122131255947440979",
+      "published_at": "2026-12-06T23:02:10.794431+00:00",
+      "published_display": "December 6, 2026 · 6:02 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — December 06, 2026\n\n🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: C1.0 (Peaked December 06, 2026 at 22:41 UTC)\n💨 Solar wind speed: 401 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Type II Radio Emission\n\nSolar radio is picking up signs of a traveling shock! 📻☀️🔆🌌\n\nImage: NASA SDO/AIA — 211/193/171 Å Composite\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.4)\n🔥 Latest solar flare: C1.0 (Peaked December 06, 2026 at 22:41 UTC)\n💨 Solar wind speed: 401 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Type II Radio Emission\n\nSolar radio is picking up signs of a traveling shock! 📻☀️🔆🌌\n\nImage: NASA SDO/AIA — 211/193/171 Å Composite\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T230210Z/image_1.jpg",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261206T200207Z",
       "facebook_id": "122131240335440979",
       "published_at": "2026-12-06T20:02:07.978280+00:00",
@@ -9514,23 +9531,6 @@
           "type": "image",
           "url": "/media/feed/20261021T190433Z/image_3.jpg",
           "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4551"
-        }
-      ]
-    },
-    {
-      "id": "20261021T190116Z",
-      "facebook_id": "122121798285440979",
-      "published_at": "2026-10-21T19:01:16.355588+00:00",
-      "published_display": "October 21, 2026 · 3:01 PM EDT",
-      "type": "coronagraph_watch",
-      "title": "Coronagraph Watch",
-      "text": "🔭 Coronagraph Watch — October 21, 2026\n\nToday’s elevated solar activity makes the outer corona worth a look.\n\n🔥 Strongest recent flare: C1.3\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
-      "display_text": "Today’s elevated solar activity makes the outer corona worth a look.\n\n🔥 Strongest recent flare: C1.3\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — CCOR-1\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261021T190116Z/image_1.jpg",
-          "alt": "Coronagraph Watch image"
         }
       ]
     }

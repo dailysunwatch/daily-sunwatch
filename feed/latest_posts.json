@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261206T020212Z",
+      "facebook_id": "122131097133440979",
+      "published_at": "2026-12-06T02:02:12.658684+00:00",
+      "published_display": "December 5, 2026 · 9:02 PM EST",
+      "type": "sunwatch",
+      "title": "Nighttime Sunwatch",
+      "text": "🌕 Nighttime Sunwatch — December 05, 2026\n\n🔆️ Solar activity: Low (B7.2)\n🔥 Latest solar flare: C1.5 (Peaked December 05, 2026 at 22:54 UTC)\n💨 Solar wind speed: 376 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nSome C-Class activity! 💥🚀\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B7.2)\n🔥 Latest solar flare: C1.5 (Peaked December 05, 2026 at 22:54 UTC)\n💨 Solar wind speed: 376 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nSome C-Class activity! 💥🚀\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261206T020212Z/image_1.jpg",
+          "alt": "Nighttime Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261205T230513Z",
       "facebook_id": "1170345462837861_122131061553440979",
       "published_at": "2026-12-05T23:05:13.355917+00:00",
@@ -9551,23 +9568,6 @@
           "type": "image",
           "url": "/media/feed/20261020T160143Z/image_6.jpg",
           "alt": "NASA SDO/AIA 94 Å solar image used by Daily Sunwatch"
-        }
-      ]
-    },
-    {
-      "id": "20261020T130114Z",
-      "facebook_id": "122121581853440979",
-      "published_at": "2026-10-20T13:01:14.452944+00:00",
-      "published_display": "October 20, 2026 · 9:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Morning Sunwatch",
-      "text": "☀️ Morning Sunwatch — October 20, 2026\n\n🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: B9.7 (Peaked October 20, 2026 at 12:16 UTC)\n💨 Solar wind speed: 348 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nAnyone else watching? 👀☀️\n\nSeveral active regions and sunspot groups are visible today, while the surrounding corona appears otherwise routine.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: B9.7 (Peaked October 20, 2026 at 12:16 UTC)\n💨 Solar wind speed: 348 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nAnyone else watching? 👀☀️\n\nSeveral active regions and sunspot groups are visible today, while the surrounding corona appears otherwise routine.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261020T130114Z/image_1.png",
-          "alt": "Morning Sunwatch image"
         }
       ]
     }

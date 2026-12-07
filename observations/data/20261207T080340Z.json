@@ -1,0 +1,27 @@
+{
+  "id": "20261207T080340Z",
+  "facebook_id": "1170345462837861_122131315767440979",
+  "published_at": "2026-12-07T08:03:40.010782+00:00",
+  "published_display": "December 7, 2026 · 3:03 AM EST",
+  "type": "sunspot_watch",
+  "title": "Sunspot Watch",
+  "text": "☀️ Sunspot Watch — December 07, 2026\n\nSunny is taking a closer look at NOAA Active Region 4588, where an unusually spot-rich active region is showing up on the solar disk.\n\n📍 Location: S11E17\n☀️ Region: AR 4588\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nA little extra texture today. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "display_text": "Sunny is taking a closer look at NOAA Active Region 4588, where an unusually spot-rich active region is showing up on the solar disk.\n\n📍 Location: S11E17\n☀️ Region: AR 4588\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nA little extra texture today. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20261207T080340Z/image_1.jpg",
+      "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4588"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261207T080340Z/image_2.jpg",
+      "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4588"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261207T080340Z/image_3.jpg",
+      "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4588"
+    }
+  ]
+}

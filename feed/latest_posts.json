@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261207T080617Z",
+      "facebook_id": "122131316265440979",
+      "published_at": "2026-12-07T08:06:17.427659+00:00",
+      "published_display": "December 7, 2026 · 3:06 AM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 07, 2026\n\n🌘 Moon phase: Waning Crescent\n💡 Illumination: 2%\n🌌 Constellation: Libra ♎\n📅 Next full moon: December 24, 2026\n\neverything looks so nice tonight!!! c: ✨🌙\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌘 Moon phase: Waning Crescent\n💡 Illumination: 2%\n🌌 Constellation: Libra ♎\n📅 Next full moon: December 24, 2026\n\neverything looks so nice tonight!!! c: ✨🌙\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261207T080617Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261207T080340Z",
       "facebook_id": "1170345462837861_122131315767440979",
       "published_at": "2026-12-07T08:03:40.010782+00:00",
@@ -9514,23 +9531,6 @@
           "type": "image",
           "url": "/media/feed/20261022T040347Z/image_1.jpg",
           "alt": "Moony Moonwatch lunar observation"
-        }
-      ]
-    },
-    {
-      "id": "20261022T040113Z",
-      "facebook_id": "122121864201440979",
-      "published_at": "2026-10-22T04:01:13.102603+00:00",
-      "published_display": "October 22, 2026 · 12:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Midnight Sunwatch",
-      "text": "🌙 Midnight Sunwatch — October 22, 2026\n\n🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: C3.5 (Peaked October 22, 2026 at 03:09 UTC)\n💨 Solar wind speed: 468 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Geomagnetic K-index of 5\n\nA little solar flare! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: C3.5 (Peaked October 22, 2026 at 03:09 UTC)\n💨 Solar wind speed: 468 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Geomagnetic K-index of 5\n\nA little solar flare! 🔥🌞\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261022T040113Z/image_1.png",
-          "alt": "Midnight Sunwatch image"
         }
       ]
     }

@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261207T110211Z",
+      "facebook_id": "122131337217440979",
+      "published_at": "2026-12-07T11:02:11.957333+00:00",
+      "published_display": "December 7, 2026 · 6:02 AM EST",
+      "type": "sunwatch",
+      "title": "Early Morning Sunwatch",
+      "text": "🌅 Early Morning Sunwatch — December 07, 2026\n\n🔆️ Solar activity: Moderate (C1.5)\n🔥 Latest solar flare: C2.7 (Peaked December 07, 2026 at 06:49 UTC)\n💨 Solar wind speed: 566 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nBlustery day! 🌫🌞👀\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Moderate (C1.5)\n🔥 Latest solar flare: C2.7 (Peaked December 07, 2026 at 06:49 UTC)\n💨 Solar wind speed: 566 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nBlustery day! 🌫🌞👀\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261207T110211Z/image_1.png",
+          "alt": "Early Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261207T080617Z",
       "facebook_id": "122131316265440979",
       "published_at": "2026-12-07T08:06:17.427659+00:00",
@@ -9514,23 +9531,6 @@
           "type": "image",
           "url": "/media/feed/20261022T070111Z/image_1.jpg",
           "alt": "Nighttime Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261022T040347Z",
-      "facebook_id": "122121864723440979",
-      "published_at": "2026-10-22T04:03:47.047367+00:00",
-      "published_display": "October 22, 2026 · 12:03 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 22, 2026\n\n🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 84%\n🌌 Constellation: Aquarius ♒\n📅 Next full moon: October 26, 2026\n\ngibbous moony is here!!! c: 💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 84%\n🌌 Constellation: Aquarius ♒\n📅 Next full moon: October 26, 2026\n\ngibbous moony is here!!! c: 💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261022T040347Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

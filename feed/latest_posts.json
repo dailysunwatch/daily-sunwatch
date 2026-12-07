@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261207T020213Z",
+      "facebook_id": "122131271943440979",
+      "published_at": "2026-12-07T02:02:13.540068+00:00",
+      "published_display": "December 6, 2026 · 9:02 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — December 06, 2026\n\nSolar activity has been elevated today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C1.4\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Solar activity has been elevated today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C1.4\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261207T020213Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261206T230514Z",
       "facebook_id": "1170345462837861_122131257837440979",
       "published_at": "2026-12-06T23:05:14.157705+00:00",
@@ -9500,23 +9517,6 @@
       "text": "🌎 East Coast Weather\n\nBurlington, VT — 58°F and Sunny ☀️",
       "display_text": "Burlington, VT — 58°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261021T220113Z",
-      "facebook_id": "122121821667440979",
-      "published_at": "2026-10-21T22:01:13.352428+00:00",
-      "published_display": "October 21, 2026 · 6:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Evening Sunwatch",
-      "text": "🌇 Evening Sunwatch — October 21, 2026\n\n🔆️ Solar activity: Low (B7.8​)\n🔥 Latest solar flare: C1.4 (Peaked October 21, 2026 at 21:19 UTC)\n💨 Solar wind speed: 455 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSunny caught a C-Class flare! 💥🌎\n\nImage: NOAA GOES-19 SUVI — 131 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B7.8​)\n🔥 Latest solar flare: C1.4 (Peaked October 21, 2026 at 21:19 UTC)\n💨 Solar wind speed: 455 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSunny caught a C-Class flare! 💥🌎\n\nImage: NOAA GOES-19 SUVI — 131 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261021T220113Z/image_1.png",
-          "alt": "Evening Sunwatch image"
-        }
-      ]
     }
   ]
 }

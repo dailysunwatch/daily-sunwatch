@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261207T140518Z",
+      "facebook_id": "1170345462837861_122131358931440979",
+      "published_at": "2026-12-07T14:05:18.301451+00:00",
+      "published_display": "December 7, 2026 · 9:05 AM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nJacksonville, FL — 81°F and Thunderstorms ⛈️",
+      "display_text": "Jacksonville, FL — 81°F and Thunderstorms ⛈️",
+      "media": []
+    },
+    {
       "id": "20261207T140212Z",
       "facebook_id": "122131358457440979",
       "published_at": "2026-12-07T14:02:12.162179+00:00",
@@ -9514,23 +9525,6 @@
           "type": "image",
           "url": "/media/feed/20261022T130113Z/image_1.jpg",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261022T100110Z",
-      "facebook_id": "122121908997440979",
-      "published_at": "2026-10-22T10:01:10.652456+00:00",
-      "published_display": "October 22, 2026 · 6:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 22, 2026\n\n🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B9.3 (Peaked October 22, 2026 at 08:12 UTC)\n💨 Solar wind speed: 463 km/s (Elevated)\n🧲 Bz: −6.2 nT (Southward)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nThe Sun is about 4.6 billion years old. Looking good for my age! 🤍☀️\n\nA bright active region near the Sun’s right limb is the main feature in today’s imagery; no clear large outward event is visible.\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B9.3 (Peaked October 22, 2026 at 08:12 UTC)\n💨 Solar wind speed: 463 km/s (Elevated)\n🧲 Bz: −6.2 nT (Southward)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nThe Sun is about 4.6 billion years old. Looking good for my age! 🤍☀️\n\nA bright active region near the Sun’s right limb is the main feature in today’s imagery; no clear large outward event is visible.\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261022T100110Z/image_1.jpg",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "20261208T050420Z",
+      "published_at": "2026-12-08T05:04:20.034892+00:00",
+      "published_display": "December 8, 2026 · 12:04 AM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch"
+    },
+    {
       "id": "20261208T050204Z",
       "published_at": "2026-12-08T05:02:04.645303+00:00",
       "published_display": "December 8, 2026 · 12:02 AM EST",

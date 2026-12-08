@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "20261208T050420Z",
+      "facebook_id": "1170345462837861_122131462647440979",
+      "published_at": "2026-12-08T05:04:20.034892+00:00",
+      "published_display": "December 8, 2026 · 12:04 AM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch",
+      "text": "☀️ Sunspot Watch — December 08, 2026\n\nA prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4587.\n\n📍 Location: S04W06\n☀️ Region: AR 4587\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "display_text": "A prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4587.\n\n📍 Location: S04W06\n☀️ Region: AR 4587\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261208T050420Z/image_1.jpg",
+          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4587"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261208T050420Z/image_2.jpg",
+          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4587"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261208T050420Z/image_3.jpg",
+          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4587"
+        }
+      ]
+    },
+    {
       "id": "20261208T050204Z",
       "facebook_id": "122131462107440979",
       "published_at": "2026-12-08T05:02:04.645303+00:00",
@@ -9512,23 +9539,6 @@
       "text": "🌎 East Coast Weather\n\nFarmingdale, NY — 66°F and Sunny ☀️",
       "display_text": "Farmingdale, NY — 66°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261022T220112Z",
-      "facebook_id": "122121986697440979",
-      "published_at": "2026-10-22T22:01:12.073437+00:00",
-      "published_display": "October 22, 2026 · 6:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Evening Sunwatch",
-      "text": "🌇 Evening Sunwatch — October 22, 2026\n\n🔆️ Solar activity: Low (B5.6)\n🔥 Latest solar flare: B8.7 (Peaked October 22, 2026 at 21:10 UTC)\n🔥 Strongest recent flare: C3.5 (Peaked October 22, 2026 at 03:09 UTC)\n💨 Solar wind speed: 414 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nA little solar spark! 💥\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B5.6)\n🔥 Latest solar flare: B8.7 (Peaked October 22, 2026 at 21:10 UTC)\n🔥 Strongest recent flare: C3.5 (Peaked October 22, 2026 at 03:09 UTC)\n💨 Solar wind speed: 414 km/s (Moderate)\n🌎 Geomagnetic activity: Unsettled (Kp 3.67)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nA little solar spark! 💥\n\nImage: NASA SDO/AIA — 304 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261022T220112Z/image_1.jpg",
-          "alt": "Evening Sunwatch image"
-        }
-      ]
     }
   ]
 }

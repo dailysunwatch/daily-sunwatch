@@ -1,0 +1,27 @@
+{
+  "id": "20261208T050420Z",
+  "facebook_id": "1170345462837861_122131462647440979",
+  "published_at": "2026-12-08T05:04:20.034892+00:00",
+  "published_display": "December 8, 2026 · 12:04 AM EST",
+  "type": "sunspot_watch",
+  "title": "Sunspot Watch",
+  "text": "☀️ Sunspot Watch — December 08, 2026\n\nA prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4587.\n\n📍 Location: S04W06\n☀️ Region: AR 4587\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "display_text": "A prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4587.\n\n📍 Location: S04W06\n☀️ Region: AR 4587\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20261208T050420Z/image_1.jpg",
+      "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4587"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261208T050420Z/image_2.jpg",
+      "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4587"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261208T050420Z/image_3.jpg",
+      "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4587"
+    }
+  ]
+}

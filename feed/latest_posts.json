@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261208T050714Z",
+      "facebook_id": "122131463547440979",
+      "published_at": "2026-12-08T05:07:14.070502+00:00",
+      "published_display": "December 8, 2026 · 12:07 AM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 08, 2026\n\n🌑 Moon phase: New Moon\n💡 Illumination: 0%\n🌌 Constellation: Scorpius ♏\n📅 Next full moon: December 24, 2026\n\ni'm hiding~ 🌑🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌑 Moon phase: New Moon\n💡 Illumination: 0%\n🌌 Constellation: Scorpius ♏\n📅 Next full moon: December 24, 2026\n\ni'm hiding~ 🌑🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261208T050714Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261208T050420Z",
       "facebook_id": "1170345462837861_122131462647440979",
       "published_at": "2026-12-08T05:04:20.034892+00:00",
@@ -9528,17 +9545,6 @@
           "alt": "Nighttime Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261022T220249Z",
-      "facebook_id": "1170345462837861_122121986991440979",
-      "published_at": "2026-10-22T22:02:49.201186+00:00",
-      "published_display": "October 22, 2026 · 6:02 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nFarmingdale, NY — 66°F and Sunny ☀️",
-      "display_text": "Farmingdale, NY — 66°F and Sunny ☀️",
-      "media": []
     }
   ]
 }

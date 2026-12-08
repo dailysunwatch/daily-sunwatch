@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261208T140209Z",
+      "facebook_id": "122131519125440979",
+      "published_at": "2026-12-08T14:02:09.266666+00:00",
+      "published_display": "December 8, 2026 · 9:02 AM EST",
+      "type": "sunwatch",
+      "title": "Morning Sunwatch",
+      "text": "☀️ Morning Sunwatch — December 08, 2026\n\n🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B7.1 (Peaked December 08, 2026 at 09:15 UTC)\n💨 Solar wind speed: 489 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe Sun doesn't rotate like a ball — its equator rotates faster than its poles. Twisty! 💛\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B5.8​)\n🔥 Latest solar flare: B7.1 (Peaked December 08, 2026 at 09:15 UTC)\n💨 Solar wind speed: 489 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe Sun doesn't rotate like a ball — its equator rotates faster than its poles. Twisty! 💛\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261208T140209Z/image_1.png",
+          "alt": "Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261208T110206Z",
       "facebook_id": "122131495533440979",
       "published_at": "2026-12-08T11:02:06.406753+00:00",
@@ -9526,23 +9543,6 @@
           "type": "image",
           "url": "/media/feed/20261023T100112Z/image_1.png",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261023T040343Z",
-      "facebook_id": "122122027281440979",
-      "published_at": "2026-10-23T04:03:43.938153+00:00",
-      "published_display": "October 23, 2026 · 12:03 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 23, 2026\n\n🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 91%\n🌌 Constellation: Pisces ♓\n📅 Next full moon: October 26, 2026\n\n*looks at image*\nthe sky is sooo pretty tonight~ ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 91%\n🌌 Constellation: Pisces ♓\n📅 Next full moon: October 26, 2026\n\n*looks at image*\nthe sky is sooo pretty tonight~ ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261023T040343Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

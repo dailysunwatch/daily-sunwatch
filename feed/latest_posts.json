@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261229T170708Z",
+      "facebook_id": "1170345462837861_122135013063440979",
+      "published_at": "2026-12-29T17:07:08.464242+00:00",
+      "published_display": "December 29, 2026 · 12:07 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nManchester, NH — 41°F and Partly Sunny ⛅",
+      "display_text": "Manchester, NH — 41°F and Partly Sunny ⛅",
+      "media": []
+    },
+    {
       "id": "20261229T170522Z",
       "facebook_id": "1170345462837861_122135012265440979",
       "published_at": "2026-12-29T17:05:22.110199+00:00",
@@ -9539,23 +9550,6 @@
           "type": "image",
           "url": "/media/feed/20261024T160118Z/image_6.png",
           "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
-        }
-      ]
-    },
-    {
-      "id": "20261024T130101Z",
-      "facebook_id": "122122301487440979",
-      "published_at": "2026-10-24T13:01:01.060548+00:00",
-      "published_display": "October 24, 2026 · 9:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Morning Sunwatch",
-      "text": "☀️ Morning Sunwatch — October 24, 2026\n\n🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: C1.0 (Peaked October 24, 2026 at 06:44 UTC)\n🔥 Strongest recent flare: C1.3 (Peaked October 23, 2026 at 19:07 UTC)\n💨 Solar wind speed: 408 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nGot a little C-Class flare! 💥🌎\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: C1.0 (Peaked October 24, 2026 at 06:44 UTC)\n🔥 Strongest recent flare: C1.3 (Peaked October 23, 2026 at 19:07 UTC)\n💨 Solar wind speed: 408 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nGot a little C-Class flare! 💥🌎\n\nImage: NASA SDO/AIA — 171 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261024T130101Z/image_1.jpg",
-          "alt": "Morning Sunwatch image"
         }
       ]
     }

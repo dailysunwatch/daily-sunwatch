@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T14:24:33.160159+00:00",
-  "updated_display": "December 29, 2026 at 9:24 AM EST",
+  "updated_at": "2026-12-29T17:05:46.322279+00:00",
+  "updated_display": "December 29, 2026 at 12:05 PM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -8,23 +8,23 @@
     },
     "latest_flare": {
       "label": "Latest Flare",
-      "value": "B4.8 · 12:31 UTC"
+      "value": "B4.9 · 14:58 UTC"
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "583 km/s · Fast"
+      "value": "608 km/s · Fast"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "1.67 · Quiet"
+      "value": "2.33 · Quiet"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
-      "value": "Warning: Geomagnetic K-index of 5 expected"
+      "value": "No active alert"
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "-4.5 nT · Normal"
+      "value": "-0.3 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T23:02:16.809624+00:00",
-  "updated_display": "December 8, 2026 at 6:02 PM EST",
+  "updated_at": "2026-12-29T14:24:33.160159+00:00",
+  "updated_display": "December 29, 2026 at 9:24 AM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -8,31 +8,31 @@
     },
     "latest_flare": {
       "label": "Latest Flare",
-      "value": "C2.5 · 15:05 UTC"
+      "value": "B4.8 · 12:31 UTC"
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "438 km/s · Moderate"
+      "value": "583 km/s · Fast"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "1.00 · Quiet"
+      "value": "1.67 · Quiet"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
-      "value": "Continued Alert: Electron 2MeV Integral Flux exceeded 1,000pfu"
+      "value": "Warning: Geomagnetic K-index of 5 expected"
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "+0.7 nT · Normal"
+      "value": "-4.5 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",
-      "value": "5 Earth-facing"
+      "value": "8 Earth-facing"
     },
     "coronal_hole_hss": {
       "label": "Coronal Hole / HSS",
-      "value": "Expected · Confirmed"
+      "value": "Expected"
     },
     "cme": {
       "label": "CME",

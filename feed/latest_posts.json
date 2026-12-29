@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "20261229T170522Z",
+      "facebook_id": "1170345462837861_122135012265440979",
+      "published_at": "2026-12-29T17:05:22.110199+00:00",
+      "published_display": "December 29, 2026 · 12:05 PM EST",
+      "type": "sunwatch",
+      "title": "Midday Sunwatch",
+      "text": "🌤️ Midday Sunwatch — December 29, 2026\n\n🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: B4.9 (Peaked December 29, 2026 at 14:58 UTC)\n💨 Solar wind speed: 608 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nOkay, that's some wind. 🌫🌞👀\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B4.2)\n🔥 Latest solar flare: B4.9 (Peaked December 29, 2026 at 14:58 UTC)\n💨 Solar wind speed: 608 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.33)\n\nOkay, that's some wind. 🌫🌞👀\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_1.png",
+          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_2.png",
+          "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_3.png",
+          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_4.png",
+          "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_5.png",
+          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261229T170522Z/image_6.png",
+          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
+        }
+      ]
+    },
+    {
       "id": "20261229T143924Z",
       "facebook_id": null,
       "published_at": "2026-12-29T14:39:24.986521+00:00",
@@ -9514,23 +9556,6 @@
           "type": "image",
           "url": "/media/feed/20261024T130101Z/image_1.jpg",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261024T100110Z",
-      "facebook_id": "122122271151440979",
-      "published_at": "2026-10-24T10:01:10.449486+00:00",
-      "published_display": "October 24, 2026 · 6:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 24, 2026\n\n🔆️ Solar activity: Low (B4.4)\n🔥 Latest solar flare: C1.0 (Peaked October 24, 2026 at 06:44 UTC)\n🔥 Strongest recent flare: C1.8 (Peaked October 23, 2026 at 10:01 UTC)\n💨 Solar wind speed: 385 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nWho's watching with me? 👀☀️\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B4.4)\n🔥 Latest solar flare: C1.0 (Peaked October 24, 2026 at 06:44 UTC)\n🔥 Strongest recent flare: C1.8 (Peaked October 23, 2026 at 10:01 UTC)\n💨 Solar wind speed: 385 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nWho's watching with me? 👀☀️\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261024T100110Z/image_1.jpg",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

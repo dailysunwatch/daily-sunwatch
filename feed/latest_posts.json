@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261230T170505Z",
+      "facebook_id": "1170345462837861_122135171319440979",
+      "published_at": "2026-12-30T17:05:05.301957+00:00",
+      "published_display": "December 30, 2026 · 12:05 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nNewark, NJ — 43°F and Mostly Sunny 🌤️",
+      "display_text": "Newark, NJ — 43°F and Mostly Sunny 🌤️",
+      "media": []
+    },
+    {
       "id": "20261230T170318Z",
       "facebook_id": "1170345462837861_122135170557440979",
       "published_at": "2026-12-30T17:03:18.554243+00:00",
@@ -9527,17 +9538,6 @@
           "alt": "Afternoon Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261025T160402Z",
-      "facebook_id": "1170345462837861_122122744335440979",
-      "published_at": "2026-10-25T16:04:02.217008+00:00",
-      "published_display": "October 25, 2026 · 12:04 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nBoston, MA — 67°F and Sunny ☀️",
-      "display_text": "Boston, MA — 67°F and Sunny ☀️",
-      "media": []
     }
   ]
 }

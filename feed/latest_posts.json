@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261230T050259Z",
+      "facebook_id": "122135098725440979",
+      "published_at": "2026-12-30T05:02:59.378607+00:00",
+      "published_display": "December 30, 2026 · 12:02 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch",
+      "text": "🌙 Midnight Sunwatch — December 30, 2026\n\n🔆️ Solar activity: Low (B4.9)\n🔥 Latest solar flare: C3.7 (Peaked December 30, 2026 at 02:17 UTC)\n💨 Solar wind speed: 611 km/s (Fast)\n🧲 Bz: −8.3 nT (Southward)\n🌎 Geomagnetic activity: Active (Kp 4.33)\n🚨 NOAA Alert: Type II Radio Emission\n\nThat wind is FAST! 🌫🌎👀\n\nSeveral bright active regions and a broad dark coronal area stand out in today’s solar images, while the coronagraph shows routine streamer structure.\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B4.9)\n🔥 Latest solar flare: C3.7 (Peaked December 30, 2026 at 02:17 UTC)\n💨 Solar wind speed: 611 km/s (Fast)\n🧲 Bz: −8.3 nT (Southward)\n🌎 Geomagnetic activity: Active (Kp 4.33)\n🚨 NOAA Alert: Type II Radio Emission\n\nThat wind is FAST! 🌫🌎👀\n\nSeveral bright active regions and a broad dark coronal area stand out in today’s solar images, while the coronagraph shows routine streamer structure.\n\nImage: NOAA GOES-19 SUVI — 171 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261230T050259Z/image_1.png",
+          "alt": "Midnight Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261230T022332Z",
       "facebook_id": "122135082669440979",
       "published_at": "2026-12-30T02:23:32.752620+00:00",
@@ -9516,17 +9533,6 @@
           "alt": "Nighttime Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261024T220357Z",
-      "facebook_id": "1170345462837861_122122473345440979",
-      "published_at": "2026-10-24T22:03:57.827293+00:00",
-      "published_display": "October 24, 2026 · 6:03 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nAlbany, NY — 59°F and Sunny ☀️",
-      "display_text": "Albany, NY — 59°F and Sunny ☀️",
-      "media": []
     }
   ]
 }

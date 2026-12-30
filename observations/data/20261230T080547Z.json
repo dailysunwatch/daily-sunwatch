@@ -1,0 +1,27 @@
+{
+  "id": "20261230T080547Z",
+  "facebook_id": "1170345462837861_122135116341440979",
+  "published_at": "2026-12-30T08:05:47.953838+00:00",
+  "published_display": "December 30, 2026 · 3:05 AM EST",
+  "type": "sunspot_watch",
+  "title": "Sunspot Watch",
+  "text": "☀️ Sunspot Watch — December 30, 2026\n\nNOAA Active Region 4603 stands out on the visible solar disk today as a prominent new region rotating onto the visible disk.\n\n📍 Location: S03E56\n☀️ Region: AR 4603\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "display_text": "NOAA Active Region 4603 stands out on the visible solar disk today as a prominent new region rotating onto the visible disk.\n\n📍 Location: S03E56\n☀️ Region: AR 4603\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T080547Z/image_1.jpg",
+      "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4603"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T080547Z/image_2.jpg",
+      "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4603"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T080547Z/image_3.jpg",
+      "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4603"
+    }
+  ]
+}

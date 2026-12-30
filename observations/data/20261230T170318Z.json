@@ -1,0 +1,37 @@
+{
+  "id": "20261230T170318Z",
+  "facebook_id": "1170345462837861_122135170557440979",
+  "published_at": "2026-12-30T17:03:18.554243+00:00",
+  "published_display": "December 30, 2026 · 12:03 PM EST",
+  "type": "sunwatch",
+  "title": "Midday Sunwatch",
+  "text": "🌤️ Midday Sunwatch — December 30, 2026\n\n🔆️ Solar activity: Low (B5.1)\n🔥 Latest solar flare: C1.4 (Peaked December 30, 2026 at 14:43 UTC)\n💨 Solar wind speed: 617 km/s (Fast)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Alert: Type II Radio Emission\n\nOkay, that's some wind. 🌬🚀👀\n\nImages: NOAA GOES-19 SUVI — 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+  "display_text": "🔆️ Solar activity: Low (B5.1)\n🔥 Latest solar flare: C1.4 (Peaked December 30, 2026 at 14:43 UTC)\n💨 Solar wind speed: 617 km/s (Fast)\n🌎 Geomagnetic activity: Unsettled (Kp 3.00)\n🚨 NOAA Alert: Type II Radio Emission\n\nOkay, that's some wind. 🌬🚀👀\n\nImages: NOAA GOES-19 SUVI — 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T170318Z/image_1.png",
+      "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T170318Z/image_2.png",
+      "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T170318Z/image_3.png",
+      "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T170318Z/image_4.png",
+      "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261230T170318Z/image_5.png",
+      "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
+    }
+  ]
+}

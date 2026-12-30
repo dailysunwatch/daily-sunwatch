@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261230T230353Z",
+      "facebook_id": "122135206155440979",
+      "published_at": "2026-12-30T23:03:53.961762+00:00",
+      "published_display": "December 30, 2026 · 6:03 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — December 30, 2026\n\nToday’s elevated solar activity makes the outer corona worth a look.\n\n🔥 Strongest recent flare: C8.8\n\nEyes on the corona today. 👀☀️\n\nImage: NOAA SWPC — CCOR-2\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Today’s elevated solar activity makes the outer corona worth a look.\n\n🔥 Strongest recent flare: C8.8\n\nEyes on the corona today. 👀☀️\n\nImage: NOAA SWPC — CCOR-2\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261230T230353Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261230T200257Z",
       "facebook_id": "122135187519440979",
       "published_at": "2026-12-30T20:02:57.669454+00:00",
@@ -9509,33 +9526,6 @@
           "type": "image",
           "url": "/media/feed/20261025T220111Z/image_1.jpg",
           "alt": "Evening Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261025T190307Z",
-      "facebook_id": "1170345462837861_122122810353440979",
-      "published_at": "2026-10-25T19:03:07.267591+00:00",
-      "published_display": "October 25, 2026 · 3:03 PM EDT",
-      "type": "sunspot_watch",
-      "title": "Sunspot Watch",
-      "text": "☀️ Sunspot Watch — October 25, 2026\n\nNOAA Active Region 4560 stands out on the visible solar disk today as an unusually spot-rich active region.\n\n📍 Location: N13W84\n☀️ Region: AR 4560\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "display_text": "NOAA Active Region 4560 stands out on the visible solar disk today as an unusually spot-rich active region.\n\n📍 Location: N13W84\n☀️ Region: AR 4560\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nThat is a lot of freckles. ☀️\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261025T190307Z/image_1.jpg",
-          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4560"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261025T190307Z/image_2.jpg",
-          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4560"
-        },
-        {
-          "type": "image",
-          "url": "/media/feed/20261025T190307Z/image_3.jpg",
-          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4560"
         }
       ]
     }

@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "20261230T230353Z",
+      "published_at": "2026-12-30T23:03:53.961762+00:00",
+      "published_display": "December 30, 2026 · 6:03 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch"
+    },
+    {
       "id": "20261230T200257Z",
       "published_at": "2026-12-30T20:02:57.669454+00:00",
       "published_display": "December 30, 2026 · 3:02 PM EST",

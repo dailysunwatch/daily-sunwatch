@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "20261230T080547Z",
+      "facebook_id": "1170345462837861_122135116341440979",
+      "published_at": "2026-12-30T08:05:47.953838+00:00",
+      "published_display": "December 30, 2026 · 3:05 AM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch",
+      "text": "☀️ Sunspot Watch — December 30, 2026\n\nNOAA Active Region 4603 stands out on the visible solar disk today as a prominent new region rotating onto the visible disk.\n\n📍 Location: S03E56\n☀️ Region: AR 4603\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "display_text": "NOAA Active Region 4603 stands out on the visible solar disk today as a prominent new region rotating onto the visible disk.\n\n📍 Location: S03E56\n☀️ Region: AR 4603\n🔥 Recent activity: No C/M/X flares listed by NOAA for this region.\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261230T080547Z/image_1.jpg",
+          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4603"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261230T080547Z/image_2.jpg",
+          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4603"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261230T080547Z/image_3.jpg",
+          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4603"
+        }
+      ]
+    },
+    {
       "id": "20261230T080257Z",
       "facebook_id": "122135115681440979",
       "published_at": "2026-12-30T08:02:57.732205+00:00",
@@ -9514,23 +9541,6 @@
           "type": "image",
           "url": "/media/feed/20261025T100105Z/image_1.png",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261025T040110Z",
-      "facebook_id": "122122541421440979",
-      "published_at": "2026-10-25T04:01:10.689555+00:00",
-      "published_display": "October 25, 2026 · 12:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Midnight Sunwatch",
-      "text": "🌙 Midnight Sunwatch — October 25, 2026\n\n🔆️ Solar activity: Low (B3.7)\n🔥 Latest solar flare: B5.2 (Peaked October 24, 2026 at 21:44 UTC)\n💨 Solar wind speed: 349 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are buzzing a bit in near-Earth space! 🛰🔌🌞\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B3.7)\n🔥 Latest solar flare: B5.2 (Peaked October 24, 2026 at 21:44 UTC)\n💨 Solar wind speed: 349 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThings are buzzing a bit in near-Earth space! 🛰🔌🌞\n\nImage: NASA SDO/AIA — 335 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261025T040110Z/image_1.jpg",
-          "alt": "Midnight Sunwatch image"
         }
       ]
     }

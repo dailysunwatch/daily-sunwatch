@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "20261231T050301Z",
+      "published_at": "2026-12-31T05:03:01.907878+00:00",
+      "published_display": "December 31, 2026 · 12:03 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch"
+    },
+    {
       "id": "20261231T020527Z",
       "published_at": "2026-12-31T02:05:27.222390+00:00",
       "published_display": "December 30, 2026 · 9:05 PM EST",

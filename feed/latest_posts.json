@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261231T080305Z",
+      "facebook_id": "122135252145440979",
+      "published_at": "2026-12-31T08:03:05.429420+00:00",
+      "published_display": "December 31, 2026 · 3:03 AM EST",
+      "type": "sunwatch",
+      "title": "Nighttime Sunwatch",
+      "text": "🌕 Nighttime Sunwatch — December 31, 2026\n\n🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: C1.1 (Peaked December 31, 2026 at 03:58 UTC)\n💨 Solar wind speed: 574 km/s (Fast)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThings are moving pretty quickly out there. 🌫🚀👀\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.5)\n🔥 Latest solar flare: C1.1 (Peaked December 31, 2026 at 03:58 UTC)\n💨 Solar wind speed: 574 km/s (Fast)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nThings are moving pretty quickly out there. 🌫🚀👀\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T080305Z/image_1.png",
+          "alt": "Nighttime Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261231T050621Z",
       "facebook_id": "122135233959440979",
       "published_at": "2026-12-31T05:06:21.432064+00:00",
@@ -9519,23 +9536,6 @@
           "type": "image",
           "url": "/media/feed/20261026T130114Z/image_1.png",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261026T100111Z",
-      "facebook_id": "122123036445440979",
-      "published_at": "2026-10-26T10:01:11.332494+00:00",
-      "published_display": "October 26, 2026 · 6:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 26, 2026\n\n🔆️ Solar activity: Low (B7.0)\n🔥 Latest solar flare: C1.9 (Peaked October 26, 2026 at 08:38 UTC)\n💨 Solar wind speed: 330 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe Sun generates its energy by fusing hydrogen into helium in its core. ⚛🖤\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B7.0)\n🔥 Latest solar flare: C1.9 (Peaked October 26, 2026 at 08:38 UTC)\n💨 Solar wind speed: 330 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe Sun generates its energy by fusing hydrogen into helium in its core. ⚛🖤\n\nImage: NOAA GOES-19 SUVI — 284 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261026T100111Z/image_1.png",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

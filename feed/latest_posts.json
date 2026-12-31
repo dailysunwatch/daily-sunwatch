@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "20261231T230620Z",
+      "facebook_id": "1170345462837861_122135348259440979",
+      "published_at": "2026-12-31T23:06:20.317589+00:00",
+      "published_display": "December 31, 2026 · 6:06 PM EST",
+      "type": "weather",
+      "title": "East Coast Weather",
+      "text": "🌎 East Coast Weather\n\nOcean City, MD — 33°F and Clear ☀️",
+      "display_text": "Ocean City, MD — 33°F and Clear ☀️",
+      "media": []
+    },
+    {
       "id": "20261231T230308Z",
       "facebook_id": "122135347743440979",
       "published_at": "2026-12-31T23:03:08.074754+00:00",
@@ -9507,23 +9518,6 @@
           "type": "image",
           "url": "/media/feed/20261027T100109Z/image_1.jpg",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261027T040357Z",
-      "facebook_id": "122123322465440979",
-      "published_at": "2026-10-27T04:03:57.417582+00:00",
-      "published_display": "October 27, 2026 · 12:03 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 27, 2026\n\n🌖 Moon phase: Waning Gibbous\n💡 Illumination: 97%\n🌌 Constellation: Aries ♈\n📅 Next full moon: November 24, 2026\n\nnooo, i'm getting smaller now 🥺🌖 ✨\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌖 Moon phase: Waning Gibbous\n💡 Illumination: 97%\n🌌 Constellation: Aries ♈\n📅 Next full moon: November 24, 2026\n\nnooo, i'm getting smaller now 🥺🌖 ✨\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261027T040357Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

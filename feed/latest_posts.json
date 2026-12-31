@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261231T050301Z",
+      "facebook_id": "122135233173440979",
+      "published_at": "2026-12-31T05:03:01.907878+00:00",
+      "published_display": "December 31, 2026 · 12:03 AM EST",
+      "type": "sunwatch",
+      "title": "Midnight Sunwatch",
+      "text": "🌙 Midnight Sunwatch — December 31, 2026\n\n🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: C1.1 (Peaked December 31, 2026 at 03:58 UTC)\n🔥 Strongest recent flare: C8.8 (Peaked December 30, 2026 at 21:03 UTC)\n💨 Solar wind speed: 539 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nA quick flare from the Sun! 🔥🌌\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B6.2)\n🔥 Latest solar flare: C1.1 (Peaked December 31, 2026 at 03:58 UTC)\n🔥 Strongest recent flare: C8.8 (Peaked December 30, 2026 at 21:03 UTC)\n💨 Solar wind speed: 539 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Warning: Geomagnetic K-index of 4 expected\n\nA quick flare from the Sun! 🔥🌌\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T050301Z/image_1.png",
+          "alt": "Midnight Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20261231T020527Z",
       "facebook_id": "122135218611440979",
       "published_at": "2026-12-31T02:05:27.222390+00:00",
@@ -9509,23 +9526,6 @@
           "type": "image",
           "url": "/media/feed/20261026T040111Z/image_1.png",
           "alt": "Midnight Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261026T010411Z",
-      "facebook_id": "122122910655440979",
-      "published_at": "2026-10-26T01:04:11.544812+00:00",
-      "published_display": "October 25, 2026 · 9:04 PM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 25, 2026\n\n🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 99%\n🌌 Constellation: Aries ♈\n📅 Next full moon: October 26, 2026\n\ni just wanted to know what phase i am... 🌙🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌔 Moon phase: Waxing Gibbous\n💡 Illumination: 99%\n🌌 Constellation: Aries ♈\n📅 Next full moon: October 26, 2026\n\ni just wanted to know what phase i am... 🌙🎀\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261026T010411Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

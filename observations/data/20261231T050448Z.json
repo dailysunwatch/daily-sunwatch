@@ -1,0 +1,27 @@
+{
+  "id": "20261231T050448Z",
+  "facebook_id": "1170345462837861_122135233587440979",
+  "published_at": "2026-12-31T05:04:48.852161+00:00",
+  "published_display": "December 31, 2026 · 12:04 AM EST",
+  "type": "sunspot_watch",
+  "title": "Sunspot Watch",
+  "text": "☀️ Sunspot Watch — December 31, 2026\n\nNOAA Active Region 4600 stands out on the visible solar disk today as an unusually crowded sunspot disk.\n\n📍 Location: N09E19\n☀️ Region: AR 4600\n🔥 Recent activity: 2 C-class flares\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "display_text": "NOAA Active Region 4600 stands out on the visible solar disk today as an unusually crowded sunspot disk.\n\n📍 Location: N09E19\n☀️ Region: AR 4600\n🔥 Recent activity: 2 C-class flares\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20261231T050448Z/image_1.jpg",
+      "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4600"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261231T050448Z/image_2.jpg",
+      "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4600"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20261231T050448Z/image_3.jpg",
+      "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4600"
+    }
+  ]
+}

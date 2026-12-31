@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "20261231T050448Z",
+      "facebook_id": "1170345462837861_122135233587440979",
+      "published_at": "2026-12-31T05:04:48.852161+00:00",
+      "published_display": "December 31, 2026 · 12:04 AM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch",
+      "text": "☀️ Sunspot Watch — December 31, 2026\n\nNOAA Active Region 4600 stands out on the visible solar disk today as an unusually crowded sunspot disk.\n\n📍 Location: N09E19\n☀️ Region: AR 4600\n🔥 Recent activity: 2 C-class flares\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "display_text": "NOAA Active Region 4600 stands out on the visible solar disk today as an unusually crowded sunspot disk.\n\n📍 Location: N09E19\n☀️ Region: AR 4600\n🔥 Recent activity: 2 C-class flares\n\nSpotted. Literally.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T050448Z/image_1.jpg",
+          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4600"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T050448Z/image_2.jpg",
+          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4600"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T050448Z/image_3.jpg",
+          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4600"
+        }
+      ]
+    },
+    {
       "id": "20261231T050301Z",
       "facebook_id": "122135233173440979",
       "published_at": "2026-12-31T05:03:01.907878+00:00",
@@ -9509,23 +9536,6 @@
           "type": "image",
           "url": "/media/feed/20261026T040413Z/image_1.jpg",
           "alt": "Moony Moonwatch lunar observation"
-        }
-      ]
-    },
-    {
-      "id": "20261026T040111Z",
-      "facebook_id": "122122952397440979",
-      "published_at": "2026-10-26T04:01:11.838866+00:00",
-      "published_display": "October 26, 2026 · 12:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Midnight Sunwatch",
-      "text": "🌙 Midnight Sunwatch — October 26, 2026\n\n🔆️ Solar activity: Low (B6.4)\n🔥 Latest solar flare: C1.5 (Peaked October 26, 2026 at 01:34 UTC)\n🔥 Strongest recent flare: C1.5 (Peaked October 25, 2026 at 19:42 UTC)\n💨 Solar wind speed: 336 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThere goes a C-Class flare! 🔥🌌\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B6.4)\n🔥 Latest solar flare: C1.5 (Peaked October 26, 2026 at 01:34 UTC)\n🔥 Strongest recent flare: C1.5 (Peaked October 25, 2026 at 19:42 UTC)\n💨 Solar wind speed: 336 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 0.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThere goes a C-Class flare! 🔥🌌\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261026T040111Z/image_1.png",
-          "alt": "Midnight Sunwatch image"
         }
       ]
     }

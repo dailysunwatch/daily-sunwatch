@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261231T020527Z",
+      "facebook_id": "122135218611440979",
+      "published_at": "2026-12-31T02:05:27.222390+00:00",
+      "published_display": "December 30, 2026 · 9:05 PM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 30, 2026\n\n🌖 Moon phase: Waning Gibbous\n💡 Illumination: 53%\n🌌 Constellation: Virgo ♍\n📅 Next full moon: January 22, 2027\n\n*peeks at photo*\nmoony is here!!! 🎀💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌖 Moon phase: Waning Gibbous\n💡 Illumination: 53%\n🌌 Constellation: Virgo ♍\n📅 Next full moon: January 22, 2027\n\n*peeks at photo*\nmoony is here!!! 🎀💕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T020527Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261231T020259Z",
       "facebook_id": "122135218197440979",
       "published_at": "2026-12-31T02:02:59.804561+00:00",
@@ -9509,23 +9526,6 @@
           "type": "image",
           "url": "/media/feed/20261026T010411Z/image_1.jpg",
           "alt": "Moony Moonwatch lunar observation"
-        }
-      ]
-    },
-    {
-      "id": "20261026T010111Z",
-      "facebook_id": "122122909941440979",
-      "published_at": "2026-10-26T01:01:11.401840+00:00",
-      "published_display": "October 25, 2026 · 9:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Nighttime Sunwatch",
-      "text": "🌕 Nighttime Sunwatch — October 25, 2026\n\n🔆️ Solar activity: Low (B2.9)\n🔥 Latest solar flare: B7.0 (Peaked October 26, 2026 at 00:13 UTC)\n💨 Solar wind speed: 334 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic electrons are elevated around Earth! 🛰⚡💡🌞\n\nImage: NASA SDO/AIA — 193 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B2.9)\n🔥 Latest solar flare: B7.0 (Peaked October 26, 2026 at 00:13 UTC)\n💨 Solar wind speed: 334 km/s (Calm)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic electrons are elevated around Earth! 🛰⚡💡🌞\n\nImage: NASA SDO/AIA — 193 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261026T010111Z/image_1.jpg",
-          "alt": "Nighttime Sunwatch image"
         }
       ]
     }

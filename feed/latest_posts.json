@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20261231T050621Z",
+      "facebook_id": "122135233959440979",
+      "published_at": "2026-12-31T05:06:21.432064+00:00",
+      "published_display": "December 31, 2026 · 12:06 AM EST",
+      "type": "moonwatch",
+      "title": "Moony Moonwatch",
+      "text": "Moony Moonwatch 🌙 — December 31, 2026\n\n🌘 Moon phase: Waning Crescent\n💡 Illumination: 43%\n🌌 Constellation: Virgo ♍\n📅 Next full moon: January 22, 2027\n\ntiny moony reporting in c: 🌙💖\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "display_text": "🌘 Moon phase: Waning Crescent\n💡 Illumination: 43%\n🌌 Constellation: Virgo ♍\n📅 Next full moon: January 22, 2027\n\ntiny moony reporting in c: 🌙💖\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20261231T050621Z/image_1.jpg",
+          "alt": "Moony Moonwatch lunar observation"
+        }
+      ]
+    },
+    {
       "id": "20261231T050448Z",
       "facebook_id": "1170345462837861_122135233587440979",
       "published_at": "2026-12-31T05:04:48.852161+00:00",
@@ -9519,23 +9536,6 @@
           "type": "image",
           "url": "/media/feed/20261026T100111Z/image_1.png",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261026T040413Z",
-      "facebook_id": "122122953615440979",
-      "published_at": "2026-10-26T04:04:13.396167+00:00",
-      "published_display": "October 26, 2026 · 12:04 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 26, 2026\n\n🌕 Moon phase: Full Moon\n💡 Illumination: 100%\n🌌 Constellation: Aries ♈\n📅 Next full moon: October 26, 2026\n\ni'm all here now!!~ ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌕 Moon phase: Full Moon\n💡 Illumination: 100%\n🌌 Constellation: Aries ♈\n📅 Next full moon: October 26, 2026\n\ni'm all here now!!~ ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261026T040413Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

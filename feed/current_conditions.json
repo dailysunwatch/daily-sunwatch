@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T05:03:09.495871+00:00",
-  "updated_display": "January 1, 2027 at 12:03 AM EST",
+  "updated_at": "2027-01-01T08:03:14.871308+00:00",
+  "updated_display": "January 1, 2027 at 3:03 AM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -12,7 +12,7 @@
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "592 km/s · Fast"
+      "value": "565 km/s · Fast"
     },
     "kp_index": {
       "label": "Kp Index",
@@ -20,15 +20,15 @@
     },
     "noaa_alert": {
       "label": "NOAA Alert",
-      "value": "Extended Warning: Geomagnetic K-index of 4 expected"
+      "value": "Continued Alert: Electron 2MeV Integral Flux exceeded 1,000pfu"
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "+2.3 nT · Normal"
+      "value": "-1.1 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",
-      "value": "9 Earth-facing"
+      "value": "10 Earth-facing"
     },
     "coronal_hole_hss": {
       "label": "Coronal Hole / HSS",

@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "20270101T020610Z",
+      "facebook_id": "1170345462837861_122135362911440979",
+      "published_at": "2027-01-01T02:06:10.934694+00:00",
+      "published_display": "December 31, 2026 · 9:06 PM EST",
+      "type": "sunspot_watch",
+      "title": "Sunspot Watch",
+      "text": "☀️ Sunspot Watch — December 31, 2026\n\nA prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4602.\n\n📍 Location: N16E24\n☀️ Region: AR 4602\n🔥 Recent activity: 2 C-class flares\n\nSomebody brought freckles to work.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "display_text": "A prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4602.\n\n📍 Location: N16E24\n☀️ Region: AR 4602\n🔥 Recent activity: 2 C-class flares\n\nSomebody brought freckles to work.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T020610Z/image_1.jpg",
+          "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4602"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T020610Z/image_2.jpg",
+          "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4602"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T020610Z/image_3.jpg",
+          "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4602"
+        }
+      ]
+    },
+    {
       "id": "20270101T020301Z",
       "facebook_id": "122135362359440979",
       "published_at": "2027-01-01T02:03:01.872914+00:00",
@@ -9503,23 +9530,6 @@
       "text": "🌎 East Coast Weather\n\nNewark, NJ — 61°F and Sunny ☀️",
       "display_text": "Newark, NJ — 61°F and Sunny ☀️",
       "media": []
-    },
-    {
-      "id": "20261027T130111Z",
-      "facebook_id": "122123419797440979",
-      "published_at": "2026-10-27T13:01:11.921215+00:00",
-      "published_display": "October 27, 2026 · 9:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Morning Sunwatch",
-      "text": "☀️ Morning Sunwatch — October 27, 2026\n\n🔆️ Solar activity: Low (B3.2)\n🔥 Latest solar flare: B3.7 (Peaked October 27, 2026 at 09:32 UTC)\n💨 Solar wind speed: 419 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 📡🔌🌞\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B3.2)\n🔥 Latest solar flare: B3.7 (Peaked October 27, 2026 at 09:32 UTC)\n💨 Solar wind speed: 419 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 📡🔌🌞\n\nImage: NOAA GOES-19 SUVI — 094 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261027T130111Z/image_1.png",
-          "alt": "Morning Sunwatch image"
-        }
-      ]
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "20270101T080305Z",
+  "facebook_id": "122135411349440979",
+  "published_at": "2027-01-01T08:03:05.316082+00:00",
+  "published_display": "January 1, 2027 · 3:03 AM EST",
+  "type": "sunwatch",
+  "title": "Nighttime Sunwatch",
+  "text": "🌕 Nighttime Sunwatch — January 01, 2027\n\n🔆️ Solar activity: Low (B7.3)\n🔥 Latest solar flare: C2.0 (Peaked January 01, 2027 at 03:14 UTC)\n💨 Solar wind speed: 565 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe solar wind picked up the pace. 🌫🌌👀\n\nImage: NASA SDO/AIA — 211/193/171 Å Composite\nData: NOAA Space Weather Prediction Center",
+  "display_text": "🔆️ Solar activity: Low (B7.3)\n🔥 Latest solar flare: C2.0 (Peaked January 01, 2027 at 03:14 UTC)\n💨 Solar wind speed: 565 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe solar wind picked up the pace. 🌫🌌👀\n\nImage: NASA SDO/AIA — 211/193/171 Å Composite\nData: NOAA Space Weather Prediction Center",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20270101T080305Z/image_1.jpg",
+      "alt": "Nighttime Sunwatch image"
+    }
+  ]
+}

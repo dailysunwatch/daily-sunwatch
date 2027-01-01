@@ -1,0 +1,27 @@
+{
+  "id": "20270101T230748Z",
+  "facebook_id": "1170345462837861_122135524065440979",
+  "published_at": "2027-01-01T23:07:48.939351+00:00",
+  "published_display": "January 1, 2027 · 6:07 PM EST",
+  "type": "sunspot_watch",
+  "title": "Sunspot Watch",
+  "text": "☀️ Sunspot Watch — January 01, 2027\n\nA prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4605.\n\n📍 Location: N05E69\n☀️ Region: AR 4605\n🔥 Recent activity: 11 C-class flares\n\nSomebody brought freckles to work.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "display_text": "A prominent sunspot group is visible across the solar disk today, associated with NOAA Active Region 4605.\n\n📍 Location: N05E69\n☀️ Region: AR 4605\n🔥 Recent activity: 11 C-class flares\n\nSomebody brought freckles to work.\n\nSunspots are cooler, magnetically active regions of the solar surface and are often associated with solar flares and other activity.\n\nImages: NASA SDO/HMI — Continuum Intensity, Intensitygram (Flattened), Intensitygram\nData: NOAA Space Weather Prediction Center + NASA SDO",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20270101T230748Z/image_1.jpg",
+      "alt": "NASA SDO/HMI Continuum Intensity of NOAA Active Region 4605"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20270101T230748Z/image_2.jpg",
+      "alt": "NASA SDO/HMI Intensitygram (Flattened) of NOAA Active Region 4605"
+    },
+    {
+      "type": "image",
+      "url": "/media/feed/20270101T230748Z/image_3.jpg",
+      "alt": "NASA SDO/HMI Intensitygram of NOAA Active Region 4605"
+    }
+  ]
+}

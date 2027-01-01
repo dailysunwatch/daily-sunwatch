@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270101T230320Z",
+      "facebook_id": "122135523195440979",
+      "published_at": "2027-01-01T23:03:20.981415+00:00",
+      "published_display": "January 1, 2027 · 6:03 PM EST",
+      "type": "sunwatch",
+      "title": "Evening Sunwatch",
+      "text": "🌇 Evening Sunwatch — January 01, 2027\n\n🔆️ Solar activity: Moderate (C1.8​)\n🔥 Latest solar flare: C1.8 (Peaked January 01, 2027 at 21:13 UTC)\n💨 Solar wind speed: 558 km/s (Fast)\n🌎 Geomagnetic activity: Active (Kp 4.00)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSunny's hair would be a mess right now. 🌫🌌👀\n\nSeveral bright active regions are visible across the solar disk, with only small sunspots apparent in white light.\n\nImage: NASA SDO/AIA — 131 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Moderate (C1.8​)\n🔥 Latest solar flare: C1.8 (Peaked January 01, 2027 at 21:13 UTC)\n💨 Solar wind speed: 558 km/s (Fast)\n🌎 Geomagnetic activity: Active (Kp 4.00)\n🚨 NOAA Alert: Geomagnetic K-index of 4\n\nSunny's hair would be a mess right now. 🌫🌌👀\n\nSeveral bright active regions are visible across the solar disk, with only small sunspots apparent in white light.\n\nImage: NASA SDO/AIA — 131 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T230320Z/image_1.jpg",
+          "alt": "Evening Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20270101T200309Z",
       "facebook_id": "122135495805440979",
       "published_at": "2027-01-01T20:03:09.158222+00:00",
@@ -9486,23 +9503,6 @@
           "type": "image",
           "url": "/media/feed/20261028T100115Z/image_1.jpg",
           "alt": "Early Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261028T040343Z",
-      "facebook_id": "122123553669440979",
-      "published_at": "2026-10-28T04:03:43.620951+00:00",
-      "published_display": "October 28, 2026 · 12:03 AM EDT",
-      "type": "moonwatch",
-      "title": "Moony Moonwatch",
-      "text": "Moony Moonwatch 🌙 — October 28, 2026\n\n🌖 Moon phase: Waning Gibbous\n💡 Illumination: 92%\n🌌 Constellation: Taurus ♉\n📅 Next full moon: November 24, 2026\n\nlook at the moon!!! ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "display_text": "🌖 Moon phase: Waning Gibbous\n💡 Illumination: 92%\n🌌 Constellation: Taurus ♉\n📅 Next full moon: November 24, 2026\n\nlook at the moon!!! ✨🌕\n\nData: U.S. Naval Observatory + NASA/JPL Horizons\nImage: NASA Scientific Visualization Studio",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261028T040343Z/image_1.jpg",
-          "alt": "Moony Moonwatch lunar observation"
         }
       ]
     }

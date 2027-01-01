@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270101T020301Z",
+      "facebook_id": "122135362359440979",
+      "published_at": "2027-01-01T02:03:01.872914+00:00",
+      "published_display": "December 31, 2026 · 9:03 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — December 31, 2026\n\nSolar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C2.2\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Solar activity has picked up today, so here’s a look at the Sun’s outer corona.\n\n🔥 Strongest recent flare: C2.2\n\nSunny is keeping watch. 👀🌌\n\nImage: NOAA SWPC — LASCO C2\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T020301Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20261231T230620Z",
       "facebook_id": "1170345462837861_122135348259440979",
       "published_at": "2026-12-31T23:06:20.317589+00:00",
@@ -9501,23 +9518,6 @@
           "type": "image",
           "url": "/media/feed/20261027T130111Z/image_1.png",
           "alt": "Morning Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261027T100109Z",
-      "facebook_id": "122123383641440979",
-      "published_at": "2026-10-27T10:01:09.661812+00:00",
-      "published_display": "October 27, 2026 · 6:01 AM EDT",
-      "type": "sunwatch",
-      "title": "Early Morning Sunwatch",
-      "text": "🌅 Early Morning Sunwatch — October 27, 2026\n\n🔆️ Solar activity: Low (B2.6)\n🔥 Latest solar flare: B3.7 (Peaked October 27, 2026 at 09:32 UTC)\n💨 Solar wind speed: 408 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰🔌🌎\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B2.6)\n🔥 Latest solar flare: B3.7 (Peaked October 27, 2026 at 09:32 UTC)\n💨 Solar wind speed: 408 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰🔌🌎\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261027T100109Z/image_1.jpg",
-          "alt": "Early Morning Sunwatch image"
         }
       ]
     }

@@ -1,0 +1,17 @@
+{
+  "id": "20270101T110305Z",
+  "facebook_id": "122135440041440979",
+  "published_at": "2027-01-01T11:03:05.520977+00:00",
+  "published_display": "January 1, 2027 · 6:03 AM EST",
+  "type": "sunwatch",
+  "title": "Early Morning Sunwatch",
+  "text": "🌅 Early Morning Sunwatch — January 01, 2027\n\n🔆️ Solar activity: Low (B10.0)\n🔥 Latest solar flare: C3.0 (Peaked January 01, 2027 at 10:07 UTC)\n💨 Solar wind speed: 562 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThat wind is FAST! 🌫🌎👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+  "display_text": "🔆️ Solar activity: Low (B10.0)\n🔥 Latest solar flare: C3.0 (Peaked January 01, 2027 at 10:07 UTC)\n💨 Solar wind speed: 562 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThat wind is FAST! 🌫🌎👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20270101T110305Z/image_1.png",
+      "alt": "Early Morning Sunwatch image"
+    }
+  ]
+}

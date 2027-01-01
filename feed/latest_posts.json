@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270101T110305Z",
+      "facebook_id": "122135440041440979",
+      "published_at": "2027-01-01T11:03:05.520977+00:00",
+      "published_display": "January 1, 2027 · 6:03 AM EST",
+      "type": "sunwatch",
+      "title": "Early Morning Sunwatch",
+      "text": "🌅 Early Morning Sunwatch — January 01, 2027\n\n🔆️ Solar activity: Low (B10.0)\n🔥 Latest solar flare: C3.0 (Peaked January 01, 2027 at 10:07 UTC)\n💨 Solar wind speed: 562 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThat wind is FAST! 🌫🌎👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B10.0)\n🔥 Latest solar flare: C3.0 (Peaked January 01, 2027 at 10:07 UTC)\n💨 Solar wind speed: 562 km/s (Fast)\n🌎 Geomagnetic activity: Quiet (Kp 2.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThat wind is FAST! 🌫🌎👀\n\nImage: NOAA GOES-19 SUVI — 304 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270101T110305Z/image_1.png",
+          "alt": "Early Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20270101T080305Z",
       "facebook_id": "122135411349440979",
       "published_at": "2027-01-01T08:03:05.316082+00:00",
@@ -9492,23 +9509,6 @@
           "type": "image",
           "url": "/media/feed/20261027T220109Z/image_1.png",
           "alt": "Evening Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261027T190126Z",
-      "facebook_id": "122123477859440979",
-      "published_at": "2026-10-27T19:01:26.894878+00:00",
-      "published_display": "October 27, 2026 · 3:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Afternoon Sunwatch",
-      "text": "☀️ Afternoon Sunwatch — October 27, 2026\n\n🔆️ Solar activity: Low (B3.7)\n🔥 Latest solar flare: B4.2 (Peaked October 27, 2026 at 17:46 UTC)\n💨 Solar wind speed: 400 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe space around Earth is getting a little energetic! 🌎⚡📡🔋\n\nA broad dark coronal-hole-like region stands out alongside several modest bright active regions; no clear large coronagraphic eruption is visible.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B3.7)\n🔥 Latest solar flare: B4.2 (Peaked October 27, 2026 at 17:46 UTC)\n💨 Solar wind speed: 400 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nThe space around Earth is getting a little energetic! 🌎⚡📡🔋\n\nA broad dark coronal-hole-like region stands out alongside several modest bright active regions; no clear large coronagraphic eruption is visible.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261027T190126Z/image_1.png",
-          "alt": "Afternoon Sunwatch image"
         }
       ]
     }

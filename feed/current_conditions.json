@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T11:03:15.417513+00:00",
-  "updated_display": "January 1, 2027 at 6:03 AM EST",
+  "updated_at": "2027-01-01T14:03:15.385408+00:00",
+  "updated_display": "January 1, 2027 at 9:03 AM EST",
   "conditions": {
     "solar_activity": {
       "label": "Solar Activity",
@@ -8,15 +8,15 @@
     },
     "latest_flare": {
       "label": "Latest Flare",
-      "value": "C3.0 · 10:07 UTC"
+      "value": "C3.3 · 12:05 UTC"
     },
     "solar_wind": {
       "label": "Solar Wind",
-      "value": "562 km/s · Fast"
+      "value": "561 km/s · Fast"
     },
     "kp_index": {
       "label": "Kp Index",
-      "value": "2.67 · Quiet"
+      "value": "2.00 · Quiet"
     },
     "noaa_alert": {
       "label": "NOAA Alert",
@@ -24,7 +24,7 @@
     },
     "imf_bz": {
       "label": "IMF Bz",
-      "value": "+3.4 nT · Normal"
+      "value": "+1.8 nT · Normal"
     },
     "active_regions": {
       "label": "Active Regions",

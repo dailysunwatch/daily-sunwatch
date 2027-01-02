@@ -1,0 +1,17 @@
+{
+  "id": "20270102T050300Z",
+  "facebook_id": "122135552409440979",
+  "published_at": "2027-01-02T05:03:00.880834+00:00",
+  "published_display": "January 2, 2027 · 12:03 AM EST",
+  "type": "sunwatch",
+  "title": "Midnight Sunwatch",
+  "text": "🌙 Midnight Sunwatch — January 02, 2027\n\n🔆️ Solar activity: Low (B9.0)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 04:14 UTC)\n💨 Solar wind speed: 533 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Alert: Type II Radio Emission\n\nA Type II radio signature just appeared! 📡📻🔆🌞\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+  "display_text": "🔆️ Solar activity: Low (B9.0)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 04:14 UTC)\n💨 Solar wind speed: 533 km/s (Elevated)\n🌎 Geomagnetic activity: Unsettled (Kp 3.33)\n🚨 NOAA Alert: Type II Radio Emission\n\nA Type II radio signature just appeared! 📡📻🔆🌞\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
+  "media": [
+    {
+      "type": "image",
+      "url": "/media/feed/20270102T050300Z/image_1.png",
+      "alt": "Midnight Sunwatch image"
+    }
+  ]
+}

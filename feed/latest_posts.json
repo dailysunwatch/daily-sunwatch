@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270102T110305Z",
+      "facebook_id": "122135601315440979",
+      "published_at": "2027-01-02T11:03:05.288546+00:00",
+      "published_display": "January 2, 2027 · 6:03 AM EST",
+      "type": "sunwatch",
+      "title": "Early Morning Sunwatch",
+      "text": "🌅 Early Morning Sunwatch — January 02, 2027\n\n🔆️ Solar activity: Low (B7.5)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 08:54 UTC)\n🔥 Strongest recent flare: C8.5 (Peaked January 01, 2027 at 23:30 UTC)\n💨 Solar wind speed: 530 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nA small burst of solar energy! 🔥🌞\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B7.5)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 08:54 UTC)\n🔥 Strongest recent flare: C8.5 (Peaked January 01, 2027 at 23:30 UTC)\n💨 Solar wind speed: 530 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 2.00)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nA small burst of solar energy! 🔥🌞\n\nImage: NASA SDO/AIA — 211 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T110305Z/image_1.jpg",
+          "alt": "Early Morning Sunwatch image"
+        }
+      ]
+    },
+    {
       "id": "20270102T080306Z",
       "facebook_id": "122135576025440979",
       "published_at": "2027-01-02T08:03:06.475465+00:00",
@@ -9483,23 +9500,6 @@
           "type": "image",
           "url": "/media/feed/20261028T190114Z/image_1.png",
           "alt": "Afternoon Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261028T170038Z",
-      "facebook_id": "122123680845440979",
-      "published_at": "2026-10-28T17:00:38.306553+00:00",
-      "published_display": "October 28, 2026 · 1:00 PM EDT",
-      "type": "lunch_break",
-      "title": "Sunny's Lunch Break",
-      "text": "🥪 Sunny's Lunch Break — October 28, 2026\n\nSunny's on lunch!\n\nHere's what caught my attention today:\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n🔥 Strongest flare: C1.0\n\nBack to work soon. Probably.",
-      "display_text": "Sunny's on lunch!\n\nHere's what caught my attention today:\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n🔥 Strongest flare: C1.0\n\nBack to work soon. Probably.",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261028T170038Z/image_1.png",
-          "alt": "Sunny's Lunch Break"
         }
       ]
     }

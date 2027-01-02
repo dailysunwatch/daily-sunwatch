@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270102T140254Z",
+      "facebook_id": "122135620533440979",
+      "published_at": "2027-01-02T14:02:54.722110+00:00",
+      "published_display": "January 2, 2027 · 9:02 AM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — January 02, 2027\n\nThings are pretty quiet, so Sunny took a casual look at the Sun’s outer corona.\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — LASCO C3\nData: NOAA Space Weather Prediction Center",
+      "display_text": "Things are pretty quiet, so Sunny took a casual look at the Sun’s outer corona.\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — LASCO C3\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T140254Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20270102T110305Z",
       "facebook_id": "122135601315440979",
       "published_at": "2027-01-02T11:03:05.288546+00:00",
@@ -9483,23 +9500,6 @@
           "type": "image",
           "url": "/media/feed/20261028T220114Z/image_1.png",
           "alt": "Evening Sunwatch image"
-        }
-      ]
-    },
-    {
-      "id": "20261028T190114Z",
-      "facebook_id": "122123705211440979",
-      "published_at": "2026-10-28T19:01:14.861204+00:00",
-      "published_display": "October 28, 2026 · 3:01 PM EDT",
-      "type": "sunwatch",
-      "title": "Afternoon Sunwatch",
-      "text": "☀️ Afternoon Sunwatch — October 28, 2026\n\n🔆️ Solar activity: Low (B4.1)\n🔥 Latest solar flare: B6.4 (Peaked October 28, 2026 at 12:52 UTC)\n💨 Solar wind speed: 395 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nLooks pretty quiet right now. 🌎\n\nA broad darker coronal region and several bright active areas are visible today, while the coronagraph shows no clearly identifiable CME.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "display_text": "🔆️ Solar activity: Low (B4.1)\n🔥 Latest solar flare: B6.4 (Peaked October 28, 2026 at 12:52 UTC)\n💨 Solar wind speed: 395 km/s (Moderate)\n🌎 Geomagnetic activity: Quiet (Kp 1.33)\n🚨 NOAA Watch: Geomagnetic Storm Category G1 Predicted\n\nLooks pretty quiet right now. 🌎\n\nA broad darker coronal region and several bright active areas are visible today, while the coronagraph shows no clearly identifiable CME.\n\nImage: NOAA GOES-19 SUVI — 195 Å\nData: NOAA Space Weather Prediction Center",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/feed/20261028T190114Z/image_1.png",
-          "alt": "Afternoon Sunwatch image"
         }
       ]
     }

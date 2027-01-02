@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "20270102T170312Z",
+      "facebook_id": "1170345462837861_122135638839440979",
+      "published_at": "2027-01-02T17:03:12.477170+00:00",
+      "published_display": "January 2, 2027 · 12:03 PM EST",
+      "type": "sunwatch",
+      "title": "Midday Sunwatch",
+      "text": "🌤️ Midday Sunwatch — January 02, 2027\n\n🔆️ Solar activity: Low (B8.6)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 08:54 UTC)\n💨 Solar wind speed: 517 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰🔌🌌\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "display_text": "🔆️ Solar activity: Low (B8.6)\n🔥 Latest solar flare: C1.6 (Peaked January 02, 2027 at 08:54 UTC)\n💨 Solar wind speed: 517 km/s (Elevated)\n🌎 Geomagnetic activity: Quiet (Kp 1.67)\n🚨 NOAA Alert: Electron 2MeV Integral Flux exceeded 1,000pfu\n\nEnergetic particles are keeping things interesting upstairs! 🛰🔌🌌\n\nImages: NOAA GOES-19 SUVI — 195, 284, 171, 304, 131, 094 Å\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_1.png",
+          "alt": "NOAA GOES-19 SUVI 195 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_2.png",
+          "alt": "NOAA GOES-19 SUVI 284 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_3.png",
+          "alt": "NOAA GOES-19 SUVI 171 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_4.png",
+          "alt": "NOAA GOES-19 SUVI 304 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_5.png",
+          "alt": "NOAA GOES-19 SUVI 131 Å solar image used by Daily Sunwatch"
+        },
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T170312Z/image_6.png",
+          "alt": "NOAA GOES-19 SUVI 094 Å solar image used by Daily Sunwatch"
+        }
+      ]
+    },
+    {
       "id": "20270102T140444Z",
       "facebook_id": "1170345462837861_122135620905440979",
       "published_at": "2027-01-02T14:04:44.522800+00:00",
@@ -9485,17 +9527,6 @@
           "alt": "Nighttime Sunwatch image"
         }
       ]
-    },
-    {
-      "id": "20261028T220346Z",
-      "facebook_id": "1170345462837861_122123732805440979",
-      "published_at": "2026-10-28T22:03:46.837272+00:00",
-      "published_display": "October 28, 2026 · 6:03 PM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nBaltimore, MD — 65°F and Mostly Cloudy 🌥️",
-      "display_text": "Baltimore, MD — 65°F and Mostly Cloudy 🌥️",
-      "media": []
     }
   ]
 }

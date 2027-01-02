@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "20270102T020303Z",
+      "facebook_id": "122135537367440979",
+      "published_at": "2027-01-02T02:03:03.274269+00:00",
+      "published_display": "January 1, 2027 · 9:03 PM EST",
+      "type": "coronagraph_watch",
+      "title": "Coronagraph Watch",
+      "text": "🔭 Coronagraph Watch — January 01, 2027\n\nThere’s been some elevated solar activity today, so here’s a look at the outer corona.\n\n🔥 Strongest recent flare: C8.5\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — LASCO C3\nData: NOAA Space Weather Prediction Center",
+      "display_text": "There’s been some elevated solar activity today, so here’s a look at the outer corona.\n\n🔥 Strongest recent flare: C8.5\n\nWatching the corona today. 👀\n\nImage: NOAA SWPC — LASCO C3\nData: NOAA Space Weather Prediction Center",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/feed/20270102T020303Z/image_1.jpg",
+          "alt": "Coronagraph Watch image"
+        }
+      ]
+    },
+    {
       "id": "20270101T230748Z",
       "facebook_id": "1170345462837861_122135524065440979",
       "published_at": "2027-01-01T23:07:48.939351+00:00",
@@ -9504,17 +9521,6 @@
           "alt": "NASA SDO/AIA 94 Å solar image used by Daily Sunwatch"
         }
       ]
-    },
-    {
-      "id": "20261028T130308Z",
-      "facebook_id": "1170345462837861_122123647869440979",
-      "published_at": "2026-10-28T13:03:08.296844+00:00",
-      "published_display": "October 28, 2026 · 9:03 AM EDT",
-      "type": "weather",
-      "title": "East Coast Weather",
-      "text": "🌎 East Coast Weather\n\nRaleigh, NC — 72°F and Foggy 🌫️",
-      "display_text": "Raleigh, NC — 72°F and Foggy 🌫️",
-      "media": []
     }
   ]
 }
